@@ -32,7 +32,9 @@ function localizedEntries(
   locale: Locale,
   meta: { lastModified?: string; changeFrequency?: MetadataRoute.Sitemap[number]["changeFrequency"]; priority: number },
 ): MetadataRoute.Sitemap {
-  const posts = getAllPosts({ locale })
+  // Mirrors declare an off-site canonical; listing them here would ask Google
+  // to index a URL that explicitly disclaims itself.
+  const posts = getAllPosts({ locale }).filter((post) => !post.canonical)
   const tags = getAllTags(locale).filter((tag) => isTagIndexable(tag, locale))
   const postsLatest = latestDate(posts.flatMap((p) => [p.date, p.updated]))
   const projectsLatest = latestDate(getAllProjects().map((p) => p.date))
@@ -86,7 +88,7 @@ function localizedEntries(
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const enPosts = getAllPosts({ locale: "en" })
+  const enPosts = getAllPosts({ locale: "en" }).filter((post) => !post.canonical)
   const projects = getAllProjects()
   const tags = getAllTags().filter((tag) => isTagIndexable(tag))
 

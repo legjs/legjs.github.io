@@ -33,6 +33,7 @@
     { "source": "/data", "destination": "/interactive/ev-charging-europe/", "statusCode": 301 },
     { "source": "/data/", "destination": "/interactive/ev-charging-europe/", "statusCode": 301 },
     { "source": "/data/stations.csv", "destination": "/interactive/ev-charging-europe/data/stations.csv.gz", "statusCode": 301 },
+    { "source": "/data/stations.csv.gz", "destination": "/interactive/ev-charging-europe/data/stations.csv.gz", "statusCode": 301 },
     { "source": "/data/summary.json", "destination": "/interactive/ev-charging-europe/data/summary.json", "statusCode": 301 },
     { "source": "/lib/libredwg", "destination": "/blog/dwg-to-kml-in-the-browser/", "statusCode": 301 }
   ]
