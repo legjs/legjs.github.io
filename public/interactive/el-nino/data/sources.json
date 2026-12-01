@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-12-01",
+  "sources": [
+    {
+      "id": "oni",
+      "name": "Oceanic Nino Index (ONI)",
+      "publisher": "NOAA Climate Prediction Center",
+      "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "accessed": "2026-12-01",
+      "period": "1950-01 to 2026-09",
+      "variable": "3-month running mean SST anomaly in the Nino 3.4 region, base period 1991-2020",
+      "note": "El Nino is ONI >= +0.5 C; La Nina is ONI <= -0.5 C."
+    },
+    {
+      "id": "soi",
+      "name": "Southern Oscillation Index (SOI)",
+      "publisher": "NOAA Climate Prediction Center",
+      "url": "https://www.cpc.ncep.noaa.gov/data/indices/soi",
+      "accessed": "2026-12-01",
+      "period": "1951-01 to 2026-10",
+      "variable": "Standardized sea-level pressure anomaly difference between Tahiti and Darwin",
+      "note": "Negative SOI generally accompanies El Nino; positive SOI accompanies La Nina."
+    },
+    {
+      "id": "gistemp",
+      "name": "GISS Surface Temperature Analysis (GISTEMP v4), Global Land-Ocean Temperature Index",
+      "publisher": "NASA Goddard Institute for Space Studies",
+      "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "accessed": "2026-12-01",
+      "period": "1950-01 to 2026-09",
+      "variable": "Monthly global land-ocean surface temperature anomaly, base period 1951-1980",
+      "note": "Used only for the lagged global-temperature comparison; it is not an ENSO index."
+    },
+    {
+      "id": "ersst",
+      "name": "Extended Reconstructed Sea Surface Temperature, Version 5 (ERSSTv5)",
+      "publisher": "NOAA National Centers for Environmental Information / PSL",
+      "url": "https://downloads.psl.noaa.gov/Datasets/noaa.ersst.v5/sst.mnmean.nc",
+      "accessed": "2026-12-01",
+      "period": "1950-01 to 2026-10 (subset 1950 onward)",
+      "variable": "Monthly mean SST on a 2 degree grid; 5S-5N, 120E-80W",
+      "note": "Anomalies computed against the 1991-2020 monthly climatology. Citation: Huang et al. (2017), doi:10.1175/JCLI-D-16-0836.1."
+    }
+  ]
+}

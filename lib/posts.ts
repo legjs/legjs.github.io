@@ -35,7 +35,7 @@ export interface Post {
   /** Slugs of the sibling translations per locale, derived from files on disk. */
   translations?: Partial<Record<Locale, string>>
   language?: string
-  interactive?: "ev-charging-europe" | "europe-earthquakes-ten-years" | "hk-ev-charging"
+  interactive?: "ev-charging-europe" | "europe-earthquakes-ten-years" | "hk-ev-charging" | "el-nino-history-in-data"
   /** Absolute URL of the canonical home when this post is a mirror (e.g. syndicated). */
   canonical?: string
   readingTime: number
@@ -114,7 +114,7 @@ function parseFile(fileName: string, dir: string, locale: Locale): Post {
     translationOf,
     translations,
     language: typeof data.language === "string" ? data.language : locale === "en" ? undefined : locale,
-    interactive: ["ev-charging-europe", "europe-earthquakes-ten-years", "hk-ev-charging"].includes(
+    interactive: ["ev-charging-europe", "europe-earthquakes-ten-years", "hk-ev-charging", "el-nino-history-in-data"].includes(
       data.interactive as string,
     )
       ? data.interactive

@@ -8,6 +8,7 @@ import { locales, localeNames } from "@/lib/i18n/config"
 import ChargingEurope from "@/components/ChargingEurope"
 import EarthquakePulse from "@/components/EarthquakePulse"
 import HkEvCharging from "@/components/HkEvCharging"
+import ElNinoPulse from "@/components/ElNinoPulse"
 import TableOfContents from "@/components/TableOfContents"
 import TagList from "@/components/TagList"
 import ReadingTools from "@/components/ReadingTools"
@@ -35,7 +36,9 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
         ? { id: "explore-network", text: t.post.interactiveChargingHeading }
         : interactiveSlug === "hk-ev-charging"
           ? { id: "explore-hk-charging", text: t.post.interactiveHkEvHeading }
-          : null
+          : interactiveSlug === "el-nino-history-in-data"
+            ? { id: "explore-el-nino", text: t.post.interactiveElNinoHeading }
+            : null
   const headings = [...introHeadings, ...(interactiveHeading ? [{ ...interactiveHeading, depth: 2 as const }] : []), ...afterHeadings]
   const { prev, next } = getAdjacentPosts(slug, locale)
   const postUrl = post.canonical ?? absUrl(localizedPath(locale, `/blog/${post.slug}/`))
@@ -189,6 +192,9 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
               ) : null}
               {interactiveSlug === "hk-ev-charging" ? (
                 <HkEvCharging basePath={siteConfig.basePath} locale={locale} />
+              ) : null}
+              {interactiveSlug === "el-nino-history-in-data" ? (
+                <ElNinoPulse basePath={siteConfig.basePath} locale={locale} />
               ) : null}
               {afterHtml && <div dangerouslySetInnerHTML={{ __html: afterHtml }} />}
             </div>

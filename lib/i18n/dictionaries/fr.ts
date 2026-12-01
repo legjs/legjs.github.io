@@ -49,7 +49,8 @@ const dict = {
     "postNavAria": "Navigation entre les articles",
     "interactiveEarthquakeHeading": "Le pouls sismique de l'Europe, sur un seul mur",
     "interactiveChargingHeading": "Carte interactive et rapport",
-    "interactiveHkEvHeading": "La carte des bornes de recharge publiques de Hong Kong"
+    "interactiveHkEvHeading": "La carte des bornes de recharge publiques de Hong Kong",
+    "interactiveElNinoHeading": "L'explorateur ENSO",
   },
   "explorer": {
     "searchLabel": "Trouvez quelque chose à lire",
@@ -245,7 +246,53 @@ const dict = {
         "title": "Réseau de recharge européen : analyse spatiale et rapport interactif"
       }
     ]
-  }
+  },
+  "elNino": {
+    loadingKicker: "Chargement des données climatiques",
+    loadingTitle: "Alignement de soixante-dix-sept années de saisons pacifiques…",
+    loadingNote: "NOAA ONI, SOI, GISTEMP et ERSSTv5, pré-agrégés en un seul paquet de données.",
+    errorTitle: "Les données ENSO interactives n'ont pas pu être chargées.",
+    errorHint: "Vérifie ta connexion et recharge la page.",
+    kicker: "Interactif · 1950–2026",
+    heading: "Le rythme lent du Pacifique",
+    intro:
+      "L'Oceanic Niño Index suit la température de surface de la mer dans une petite zone du Pacifique équatorial — et cette zone pousse la température mondiale quelques mois plus tard. Explore plus de neuf cents saisons de trois mois qui se chevauchent, les événements les plus forts jamais enregistrés, le profil de température équatorial, et la proximité avec laquelle l'atmosphère suit l'océan.",
+    statLatest: "ONI, {season} — {phase}",
+    statElNinoMonths: "mois El Niño sur {episodes} épisodes",
+    statLaNinaMonths: "mois La Niña sur {episodes} épisodes",
+    statSoi: "corrélation entre l'OSI et l'ONI (atmosphère vs océan)",
+    phaseElNino: "El Niño",
+    phaseLaNina: "La Niña",
+    phaseNeutral: "neutre",
+    legendElNino: "El Niño (ONI ≥ +0,5 °C)",
+    legendLaNina: "La Niña (ONI ≤ −0,5 °C)",
+    legendNeutral: "neutre",
+    timelineTitle: "Plus de neuf cents saisons qui se chevauchent",
+    timelineSubtitle: "Chaque barre est une saison de trois mois centrée sur un mois, 1950–2026. Survole pour la valeur ; clique sur un événement ci-dessous pour l'isoler.",
+    timelineAria: "Oceanic Niño Index de 1950 à 2026, une barre par saison",
+    timelineNote: "Les lignes pointillées marquent les seuils de ±0,5 °C du NOAA qui séparent El Niño, neutre et La Niña.",
+    timelineSelectedNote: "L'événement choisi est mis en évidence ; tout ce qui est hors de sa série de saisons El Niño est estompé. Reclique pour annuler.",
+    eventsTitle: "Les événements les plus forts jamais enregistrés",
+    eventsSubtitle: "Épisodes atteignant au moins +1,5 °C à leur pic. La température mondiale vient de GISTEMP, dé-traitée ; la dernière colonne est douze mois après le pic.",
+    eventsHeadEvent: "Événement",
+    eventsHeadPeak: "Pic ONI",
+    eventsHeadTempAtPeak: "T au pic",
+    eventsHeadTempAfter: "T +12 mois",
+    eventsNote: "Les anomalies de température sont relatives à la période 1951–1980. Remarque comment un même pic ONI réchauffe davantage la planète au fil des décennies.",
+    sstTitle: "Le long de l'équateur, mois par mois",
+    sstSubtitle: "Anomalie de température de surface de la mer de 120°E à 280°E dans 5° de part et d'autre de l'équateur (ERSSTv5, base 1991–2020). Fais glisser le curseur.",
+    sstAria: "Anomalie de température de surface le long de l'équateur pour le mois choisi",
+    sstSliderAria: "Choisir le mois du profil équatorial",
+    sstNote: "El Niño est un réarrangement à l'échelle du bassin, pas une simple tache chaude : l'eau chaude s'étend vers l'est sur tout le Pacifique équatorial.",
+    lagTitle: "La température mondiale suit l'océan",
+    lagSubtitle: "Corrélation de Pearson entre l'ONI dé-traité et la température mondiale dé-traitée, pour des décalages de 0 à 12 mois.",
+    lagAria: "Corrélation entre l'ONI et la température mondiale selon le décalage en mois",
+    lagNote: "Le lien culmine environ deux mois après l'ONI et s'estompe sur l'année qui suit. Corrélation n'est pas causalité — mais le mécanisme est bien compris.",
+    sourceBefore: "Données : ",
+    sourceBuilt: "Construit le",
+    sourceDefinition:
+      "L'ONI est la moyenne mobile sur trois mois de l'anomalie de température de surface dans la région Niño 3.4 (5°N–5°S, 120°O–170°O), base 1991–2020.",
+  },
 } satisfies Dictionary
 
 export default dict
