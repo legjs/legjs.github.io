@@ -28,3 +28,4 @@ next-env.d.ts
 
 # Blogger sync state (OAuth credentials, sync cache, dry-run previews)
 /.blogger-sync/
+scripts/__pycache__/
