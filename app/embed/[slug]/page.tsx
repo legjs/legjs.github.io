@@ -2,7 +2,6 @@ import { notFound } from "next/navigation"
 import type { Metadata } from "next"
 import EarthquakePulse from "@/components/EarthquakePulse"
 import HkEvCharging from "@/components/HkEvCharging"
-import ElNinoPulse from "@/components/ElNinoPulse"
 import { siteConfig } from "@/lib/site"
 
 /**
@@ -13,7 +12,6 @@ import { siteConfig } from "@/lib/site"
 const EMBED_TITLES: Record<string, string> = {
   "europe-earthquakes-ten-years": "Europe's seismic pulse — ten years of earthquakes",
   "hk-ev-charging": "Hong Kong's EV charging network",
-  "el-nino-history-in-data": "The Pacific's slow heartbeat — ENSO since 1950",
 }
 
 export function generateStaticParams() {
@@ -44,9 +42,6 @@ export default async function EmbedPage({
       ) : null}
       {slug === "hk-ev-charging" ? (
         <HkEvCharging basePath={siteConfig.basePath} locale="en" />
-      ) : null}
-      {slug === "el-nino-history-in-data" ? (
-        <ElNinoPulse basePath={siteConfig.basePath} locale="en" />
       ) : null}
     </main>
   )

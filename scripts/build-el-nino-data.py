@@ -207,6 +207,9 @@ def build() -> None:
     soi = parse_soi()
     gistemp = parse_gistemp()
     sst_months, sst_values = load_equatorial_sst()
+    # Encode SST anomalies as integer centidegrees to keep the bundle compact
+    # enough to inline into the blog page (the explorer divides by 100).
+    sst_encoded = [[round(value * 100) for value in row] for row in sst_values]
 
     oni_months = [month_key(row[0]) for row in oni_rows]
     oni_values = [round(row[3], 2) for row in oni_rows]
@@ -363,7 +366,8 @@ def build() -> None:
             "lonCount": 81,
             "latRange": [-5, 5],
             "climatology": "1991-2020",
-            "values": sst_values,
+            "scale": 0.01,
+            "values": sst_encoded,
         },
         "events": events,
     }

@@ -1,8 +1,9 @@
 "use client"
 
-import { useEffect, useMemo, useRef, useState } from "react"
+import { useMemo, useRef, useState } from "react"
 import { elNinoCopy, elNinoLocaleTag } from "./elNino/copy"
 import styles from "./elNino/ElNinoPulse.module.css"
+import bundleJson from "@/public/interactive/el-nino/data/bundle.json"
 import type { Locale } from "@/lib/i18n/config"
 
 type EnsoEvent = {
@@ -40,6 +41,7 @@ type Bundle = {
     lonCount: number
     latRange: number[]
     climatology: string
+    scale: number
     values: number[][]
   }
   events: EnsoEvent[]
@@ -49,6 +51,11 @@ type Props = {
   basePath: string
   locale?: Locale
 }
+
+/** SST anomalies are stored as integer centidegrees in the bundle. */
+const SST_SCALE = 0.01
+
+const bundle = bundleJson as unknown as Bundle
 
 const PHASE_COLORS: Record<string, string> = {
   "el-nino": "var(--el-red)",
@@ -84,35 +91,12 @@ export default function ElNinoPulse({ basePath, locale = "en" }: Props) {
   const localeTag = elNinoLocaleTag(locale)
   const formatCount = (value: number) => value.toLocaleString(localeTag)
 
-  const [bundle, setBundle] = useState<Bundle | null>(null)
-  const [error, setError] = useState<string | null>(null)
   const [hover, setHover] = useState<{ index: number; x: number; y: number } | null>(null)
   const [selected, setSelected] = useState<EnsoEvent | null>(null)
-  const [sstMonth, setSstMonth] = useState<number | null>(null)
+  const [sstMonth, setSstMonth] = useState(bundle.sst.months.length - 1)
   const timelineRef = useRef<HTMLDivElement>(null)
 
-  useEffect(() => {
-    let active = true
-    fetch(`${basePath}/interactive/el-nino/data/bundle.json`)
-      .then(response => {
-        if (!response.ok) throw new Error(`${response.status} ${response.statusText}`)
-        return response.json() as Promise<Bundle>
-      })
-      .then(data => {
-        if (!active) return
-        setBundle(data)
-        setSstMonth(data.sst.months.length - 1)
-      })
-      .catch((reason: unknown) => {
-        if (active) setError(reason instanceof Error ? reason.message : "data unavailable")
-      })
-    return () => {
-      active = false
-    }
-  }, [basePath])
-
   const stats = useMemo(() => {
-    if (!bundle) return null
     const counts = { "el-nino": 0, "la-nina": 0, neutral: 0 }
     for (const phase of bundle.oni.phases) counts[phase as keyof typeof counts] += 1
     const episodes = { "el-nino": 0, "la-nina": 0 }
@@ -127,7 +111,6 @@ export default function ElNinoPulse({ basePath, locale = "en" }: Props) {
   }, [bundle])
 
   const timelineBars = useMemo(() => {
-    if (!bundle) return []
     const { months, values, phases } = bundle.oni
     const n = values.length
     const plotW = PLOT.x1 - PLOT.x0
@@ -151,7 +134,6 @@ export default function ElNinoPulse({ basePath, locale = "en" }: Props) {
   }, [bundle, selected])
 
   const decadeTicks = useMemo(() => {
-    if (!bundle) return []
     const ticks: { x: number; year: number }[] = []
     for (let year = 1950; year <= 2026; year += 10) {
       const index = monthIndex(bundle.oni.months, `${year}-01`)
@@ -161,10 +143,10 @@ export default function ElNinoPulse({ basePath, locale = "en" }: Props) {
   }, [bundle])
 
   const sstSeries = useMemo(() => {
-    if (!bundle || sstMonth === null) return null
     const { lonStart, lonStep, lonCount, values } = bundle.sst
-    const row = values[sstMonth]
-    if (!row) return null
+    const raw = values[sstMonth]
+    if (!raw) return null
+    const row = raw.map(v => v * SST_SCALE)
     const w = 460
     const h = 150
     const pad = { l: 30, r: 8, t: 10, b: 22 }
@@ -175,10 +157,9 @@ export default function ElNinoPulse({ basePath, locale = "en" }: Props) {
     const path = row.map((v, i) => `${i === 0 ? "M" : "L"}${xFor(i).toFixed(1)},${yForSst(v).toFixed(1)}`).join(" ")
     const lonTicks = [140, 180, 220, 260].map(lon => ({ lon, x: xFor((lon - lonStart) / lonStep) }))
     return { w, h, pad, row, xFor, yForSst, path, lonTicks, lo, hi }
-  }, [bundle, sstMonth])
+  }, [sstMonth])
 
   const lagSeries = useMemo(() => {
-    if (!bundle) return null
     const { lags, correlations, bestLag } = bundle.temperature.lag
     const w = 460
     const h = 150
@@ -187,29 +168,6 @@ export default function ElNinoPulse({ basePath, locale = "en" }: Props) {
     const bandW = (w - pad.l - pad.r) / lags.length
     return { lags, correlations, bestLag, w, h, pad, max, bandW }
   }, [bundle])
-
-  if (error) {
-    return (
-      <section id="explore-el-nino" className={`${styles.root} not-prose`} lang={locale}>
-        <div className={styles.error}>
-          <p>{copy.errorTitle}</p>
-          <p className={styles.errorHint}>{error} — {copy.errorHint}</p>
-        </div>
-      </section>
-    )
-  }
-
-  if (!bundle || !stats || sstMonth === null) {
-    return (
-      <section id="explore-el-nino" className={`${styles.root} not-prose`} lang={locale}>
-        <div className={styles.loading} aria-live="polite">
-          <div className={styles.loadingKicker}>{copy.loadingKicker}</div>
-          <div className={styles.loadingTitle}>{copy.loadingTitle}</div>
-          <p className={styles.loadingNote}>{copy.loadingNote}</p>
-        </div>
-      </section>
-    )
-  }
 
   const { oni, soi, temperature, sst, events, meta } = bundle
   const latest = meta.latest
