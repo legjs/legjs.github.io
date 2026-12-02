@@ -1,7 +1,6 @@
 "use client"
 
 import { useEffect, useMemo, useState } from "react"
-import { loadEarthquakeBundle } from "./earthquake/data"
 import DepthColumns from "./earthquake/DepthColumns"
 import EnergyLedger from "./earthquake/EnergyLedger"
 import HeatmapMap from "./earthquake/HeatmapMap"
@@ -9,10 +8,24 @@ import PulseWall, { type WallView } from "./earthquake/PulseWall"
 import { eqCopy, eqLocaleTag } from "./earthquake/copy"
 import styles from "./earthquake/EarthquakePulse.module.css"
 import type { Bundle } from "./earthquake/types"
+import metaJson from "@/public/interactive/europe-earthquakes/data/meta.json"
+import dailyJson from "@/public/interactive/europe-earthquakes/data/daily.json"
+import depthJson from "@/public/interactive/europe-earthquakes/data/depth.json"
+import topJson from "@/public/interactive/europe-earthquakes/data/top.json"
+import gridJson from "@/public/interactive/europe-earthquakes/data/grid.json"
 import type { Locale } from "@/lib/i18n/config"
 import { fmt } from "@/lib/i18n"
 
 const DAY_MS = 86_400_000
+
+/** Bundle inlined at build time so the charts render into the static HTML. */
+const bundle = {
+  meta: metaJson,
+  daily: dailyJson,
+  depth: depthJson,
+  top: topJson,
+  grid: gridJson,
+} as unknown as Bundle
 
 type Props = {
   basePath: string
@@ -25,10 +38,8 @@ export default function EarthquakePulse({ basePath, locale = "en" }: Props) {
   const formatCount = (value: number) => value.toLocaleString(localeTag)
   const formatEnergy = (joules: number) => `${(joules / 1e15).toFixed(1)} PJ`
 
-  const [bundle, setBundle] = useState<Bundle | null>(null)
-  const [error, setError] = useState<string | null>(null)
   const [theme, setTheme] = useState<"light" | "dark">("light")
-  const [view, setView] = useState<WallView>({ start: 0, end: 1 })
+  const [view, setView] = useState<WallView>({ start: 0, end: bundle.daily.days })
   const [focusProvince, setFocusProvince] = useState<number | null>(null)
   const [mode, setMode] = useState<"energy" | "count">("energy")
   const [exclude2023, setExclude2023] = useState(false)
@@ -42,32 +53,13 @@ export default function EarthquakePulse({ basePath, locale = "en" }: Props) {
     return () => observer.disconnect()
   }, [])
 
-  useEffect(() => {
-    let active = true
-    loadEarthquakeBundle(basePath)
-      .then(data => {
-        if (!active) return
-        setBundle(data)
-        setView({ start: 0, end: data.daily.days })
-      })
-      .catch((reason: unknown) => {
-        if (!active) return
-        setError(reason instanceof Error ? reason.message : "Could not load the earthquake data.")
-      })
-    return () => {
-      active = false
-    }
-  }, [basePath])
-
   const stats = useMemo(() => {
-    if (!bundle) return null
-    const { headline, provinces, years } = bundle.meta
+    const { headline, provinces } = bundle.meta
     const busiest = provinces.reduce((best, province) => (province.count > best.count ? province : best), provinces[0])
     return { headline, busiest }
-  }, [bundle])
+  }, [])
 
   const zoomYear = (year: number) => {
-    if (!bundle) return
     const startMs = Date.parse(bundle.daily.start)
     const start = Math.floor((Date.UTC(year, 0, 1) - startMs) / DAY_MS)
     const end = Math.floor((Date.UTC(year + 1, 0, 1) - startMs) / DAY_MS)
@@ -75,36 +67,7 @@ export default function EarthquakePulse({ basePath, locale = "en" }: Props) {
     setFocusProvince(null)
   }
 
-  if (error) {
-    return (
-      <section id="explore-earthquakes" className={`${styles.root} not-prose`} lang={locale}>
-        <div className={styles.error}>
-          <p>{copy.errorTitle}</p>
-          <p className={styles.errorDetail}>{error}</p>
-          <p>
-            {copy.errorHintBefore}{" "}
-            <a href={`${basePath}/interactive/europe-earthquakes/data/meta.json`}>{copy.errorDataLink}</a>
-            {copy.errorHintAfter}
-          </p>
-        </div>
-      </section>
-    )
-  }
-
-  if (!bundle || !stats) {
-    return (
-      <section id="explore-earthquakes" className={`${styles.root} not-prose`} lang={locale}>
-        <div className={styles.loading} aria-live="polite">
-          <div className={styles.loadingKicker}>{copy.loadingKicker}</div>
-          <div className={styles.loadingTitle}>{copy.loadingTitle}</div>
-          <div className={styles.loadingBar} />
-          <p className={styles.loadingNote}>{copy.loadingNote}</p>
-        </div>
-      </section>
-    )
-  }
-
-  const { meta, daily, depth, top, grid, boundary } = bundle
+  const { meta, daily, depth, top, grid } = bundle
   const busiestShare = stats.busiest.count / meta.totalEvents
 
   return (
@@ -178,7 +141,6 @@ export default function EarthquakePulse({ basePath, locale = "en" }: Props) {
                 basePath={basePath}
                 meta={meta}
                 grid={grid}
-                boundary={boundary}
                 theme={theme}
                 mode={mode}
                 focusProvince={focusProvince}

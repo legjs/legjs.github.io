@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import type { Meta, Grid, Boundary } from "./types"
+import type { Meta, Grid } from "./types"
 import DensityMap from "../map/DensityMap"
 import type { DensityScheme } from "../map/DensityMap"
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -13,7 +13,6 @@ type Props = {
   basePath: string
   meta: Meta
   grid: Grid
-  boundary: Boundary
   theme: "light" | "dark"
   mode: "energy" | "count"
   focusProvince: number | null
@@ -66,7 +65,7 @@ function frameMetric(array: "wy" | "we" | "wyc" | "wec", frame: number): Express
   return ["+", ["*", a, 1 - frac], ["*", b, frac]]
 }
 
-export default function HeatmapMap({ basePath, meta, grid, boundary, theme, mode, focusProvince, copy, localeTag }: Props) {
+export default function HeatmapMap({ basePath, meta, grid, theme, mode, focusProvince, copy, localeTag }: Props) {
   const scheme = mode === "energy" ? ENERGY_RAMP : COUNT_RAMP
   const focus = focusProvince !== null ? meta.provinces[focusProvince]?.id ?? null : null
 

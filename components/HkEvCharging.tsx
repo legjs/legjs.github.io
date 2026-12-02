@@ -6,6 +6,12 @@ import { hkEvCopy } from "./hkEv/copy"
 import styles from "./hkEv/HkEvCharging.module.css"
 import Link from "next/link"
 import { localizedPath, type Locale } from "@/lib/i18n"
+import metaJson from "@/public/interactive/hk-ev-charging/data/meta.json"
+import compareJson from "@/public/interactive/hk-ev-charging/data/eu_compare.json"
+
+/** Inlined at build time so the tables and rankings render into static HTML. */
+const meta = metaJson as Meta
+const compare = compareJson as CompareData
 
 type Meta = {
   generatedAt: string
@@ -57,9 +63,6 @@ export default function HkEvCharging({ basePath, locale = "en" }: Props) {
   const formatCount = (value: number) => value.toLocaleString(localeTag)
   const dataRoot = `${basePath}/interactive/hk-ev-charging/data`
 
-  const [meta, setMeta] = useState<Meta | null>(null)
-  const [compare, setCompare] = useState<CompareData | null>(null)
-  const [error, setError] = useState<string | null>(null)
   const [theme, setTheme] = useState<"light" | "dark">("light")
   const [mode, setMode] = useState<HkClassMode>("all")
   const [district, setDistrict] = useState<number | null>(null)
@@ -75,32 +78,8 @@ export default function HkEvCharging({ basePath, locale = "en" }: Props) {
     return () => observer.disconnect()
   }, [])
 
-  useEffect(() => {
-    let active = true
-    fetch(`${dataRoot}/meta.json`)
-      .then(response => {
-        if (!response.ok) throw new Error(`${response.status} ${response.statusText}`)
-        return response.json() as Promise<Meta>
-      })
-      .then(data => { if (active) setMeta(data) })
-      .catch((reason: unknown) => {
-        if (active) setError(reason instanceof Error ? reason.message : "data unavailable")
-      })
-    fetch(`${dataRoot}/eu_compare.json`)
-      .then(response => {
-        if (!response.ok) throw new Error(`${response.status} ${response.statusText}`)
-        return response.json() as Promise<CompareData>
-      })
-      .then(data => { if (active) setCompare(data) })
-      .catch((reason: unknown) => {
-        if (active) setError(reason instanceof Error ? reason.message : "data unavailable")
-      })
-    return () => { active = false }
-  }, [dataRoot])
-
   // Recompute district ranking for the selected class, largest first.
   const ranking = useMemo(() => {
-    if (!meta) return []
     const key = mode === "std" ? "std" : mode === "med" ? "med" : mode === "dc" ? "dc" : "chargers"
     return meta.perDistrict
       .map(row => ({ ...row, value: row[key as keyof typeof row] as number }))
@@ -110,7 +89,6 @@ export default function HkEvCharging({ basePath, locale = "en" }: Props) {
   const maxBar = useMemo(() => Math.max(1, ...ranking.map(row => row.value)), [ranking])
 
   const compareRows = useMemo(() => {
-    if (!compare) return []
     const metrics = {
       points: (row: CompareCountry) => row.points,
       pps: (row: CompareCountry) => row.ppsMedian,
@@ -143,29 +121,6 @@ export default function HkEvCharging({ basePath, locale = "en" }: Props) {
     }
     return (value: number) => `${value.toLocaleString(localeTag, { maximumFractionDigits: 1 })}%`
   }, [compareMetric, formatCount, localeTag])
-
-  if (error) {
-    return (
-      <section id="explore-hk-charging" className={`${styles.root} not-prose`} lang={locale}>
-        <div className={styles.error}>
-          <p>{copy.errorTitle}</p>
-          <p className={styles.errorHint}>{error} — {copy.errorHint}</p>
-        </div>
-      </section>
-    )
-  }
-
-  if (!meta) {
-    return (
-      <section id="explore-hk-charging" className={`${styles.root} not-prose`} lang={locale}>
-        <div className={styles.loading} aria-live="polite">
-          <div className={styles.kicker}>{copy.kicker}</div>
-          <div className={styles.loadingTitle}>{copy.loading}</div>
-          <p className={styles.loadingNote}>{copy.loadingNote}</p>
-        </div>
-      </section>
-    )
-  }
 
   const { totals } = meta
   const snapshotDate = meta.generatedAt.slice(0, 10)
