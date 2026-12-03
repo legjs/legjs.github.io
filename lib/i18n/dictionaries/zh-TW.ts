@@ -56,6 +56,7 @@ const zhTW = {
     interactiveChargingHeading: "互動地圖與報告",
     interactiveHkEvHeading: "香港公共充電地圖",
     interactiveElNinoHeading: "ENSO 探索器",
+    interactiveElNinoExplainerHeading: "親眼看見聖嬰",
   },
   explorer: {
     searchLabel: "找點值得讀的東西",
@@ -291,6 +292,28 @@ const zhTW = {
     sourceBuilt: "建置於",
     sourceDefinition:
       "ONI 是尼諾 3.4 區（5°N–5°S，120°W–170°W）海溫異常的三個月滑動平均，基準期 1991–2020。",
+  },
+  elNinoExplainer: {
+    profilesTitle: "同一片海洋，兩種性格",
+    profilesSubtitle: "沿赤道的海溫異常剖面，從印尼一直到南美。左圖：2025 年 7 月，太平洋處於中性狀態。右圖：2026 年 10 月，事件進行中。右邊那團深紅色隆起就是聖嬰本身——本來是全球最冷的開闊海域的東太平洋，比正常高了 3–4 °C。",
+    profilesNormalLabel: "中性太平洋",
+    profilesNinoLabel: "聖嬰",
+    profilesNote: "兩條曲線都是 NOAA ERSSTv5 的真實觀測，經五個月平滑。中性時暖池在西邊；聖嬰時暖水整體東移，一路推到南美沿岸。",
+    axisLongitude: "沿赤道",
+    travelTitle: "看暖水一路東移",
+    travelSubtitle: "拖動滑塊，逐月回看 1950 年 1 月以來的每個月。每根色條是赤道太平洋的一個經度切片；紅色比正常暖，藍色比正常冷。向東滑過整個大洋的暖水團，就是每次聖嬰的發動機。",
+    travelAria: "所選月份的赤道海溫異常剖面",
+    travelSliderAria: "選擇月份",
+    travelWarm: "比正常暖",
+    travelCool: "比正常冷",
+    travelNote: "試試 1997 年 11 月、1983 年 1 月或 2026 年 10 月，看看三次最強事件。強聖嬰時東邊變成深紅、西邊反而略轉藍——暖池是真的搬家了。",
+    scatterTitle: "同一片海，更暖的地球",
+    scatterSubtitle: "每個圓點是一次強聖嬰事件：橫軸是峰值 ONI，縱軸是同一時刻的全球溫度異常（NASA GISTEMP）。懸停或點按圓點看詳情，圓點大小對應事件持續時間。",
+    scatterAria: "八次強聖嬰事件的峰值 ONI 與全球溫度異常對照",
+    scatterXAxis: "峰值 ONI（°C）",
+    scatterYAxis: "全球溫度異常（°C）",
+    scatterNote: "從左往右看這條漂移：強度幾乎相同的事件，如今落在比 1970 年代暖 1 °C 的地球上。聖嬰沒有變強——是它腳下的基準升高了。",
+    sourceNote: "資料來源：NOAA CPC 海洋尼諾指數與南方振盪指數、NOAA ERSSTv5 海溫、NASA GISTEMP v4 全球溫度異常。全部為直接觀測值；處理細節見程式碼庫。",
   },
 } satisfies Dictionary
 

@@ -57,6 +57,7 @@ const en = {
     interactiveChargingHeading: "Interactive map and report",
     interactiveHkEvHeading: "Hong Kong’s public charging map",
     interactiveElNinoHeading: "The ENSO explorer",
+    interactiveElNinoExplainerHeading: "See El Niño for yourself",
   },
   explorer: {
     searchLabel: "Find something worth reading",
@@ -297,6 +298,29 @@ const en = {
     sourceBuilt: "Built",
     sourceDefinition:
       "ONI is the three-month running mean SST anomaly in the Niño 3.4 region (5°N–5°S, 120°W–170°W), base period 1991–2020.",
+  },
+
+  elNinoExplainer: {
+    profilesTitle: "One ocean, two personalities",
+    profilesSubtitle: "Sea-surface temperature anomaly along the equator, from Indonesia to South America. Left: July 2025, when the Pacific was neutral. Right: October 2026, mid-event. The dark-red bump on the right is El Niño itself — the eastern Pacific, normally the coldest open ocean on Earth, running 3–4 °C hotter than normal.",
+    profilesNormalLabel: "Neutral Pacific",
+    profilesNinoLabel: "El Niño",
+    profilesNote: "Both curves are real observations from NOAA's ERSSTv5 dataset, smoothed over five months. In a neutral Pacific the warm pool sits in the west; in an El Niño the warmth has migrated east, right up to the coast of South America.",
+    axisLongitude: "Along the equator",
+    travelTitle: "Watch the warm water travel",
+    travelSubtitle: "Drag the slider to move through every month since January 1950. Each bar is one longitude slice of the equatorial Pacific; red is warmer than normal, blue cooler. The warm blob that slides east across the basin is the engine of every El Niño.",
+    travelAria: "Equatorial sea-surface temperature anomaly for the selected month",
+    travelSliderAria: "Select month",
+    travelWarm: "warmer than normal",
+    travelCool: "cooler than normal",
+    travelNote: "Try November 1997, January 1983, or October 2026 to see the three strongest events. Notice how during strong El Niños the east turns deep red while the west turns slightly blue — the warm pool has physically moved.",
+    scatterTitle: "Same ocean, warmer planet",
+    scatterSubtitle: "Each dot is a strong El Niño event: horizontal position is its peak ONI, vertical position is the global temperature anomaly at that same moment (NASA GISTEMP). Hover or tap a dot for details. Dot size scales with the event's duration.",
+    scatterAria: "Peak ONI versus global temperature anomaly for eight strong El Niño events",
+    scatterXAxis: "Peak ONI (°C)",
+    scatterYAxis: "Global temperature anomaly (°C)",
+    scatterNote: "Read the drift from left to right: events of nearly identical strength now land on a planet 1 °C hotter than they did in the 1970s. El Niño did not get stronger — the baseline underneath it rose.",
+    sourceNote: "Data: NOAA CPC Oceanic Niño Index and Southern Oscillation Index, NOAA ERSSTv5 sea-surface temperatures, NASA GISTEMP v4 global temperature anomalies. All values are direct observations; processing notes are in the repository.",
   },
 }
 

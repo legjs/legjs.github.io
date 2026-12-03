@@ -51,6 +51,7 @@ const dict = {
     "interactiveChargingHeading": "Interaktive Karte und Bericht",
     "interactiveHkEvHeading": "Hong Kongs öffentliche Lade-Infrastruktur-Karte",
     "interactiveElNinoHeading": "Der ENSO-Explorer",
+    "interactiveElNinoExplainerHeading": "El Niño selbst sehen",
   },
   "explorer": {
     "searchLabel": "Finde etwas Lesenswertes",
@@ -292,6 +293,28 @@ const dict = {
     sourceBuilt: "Erstellt",
     sourceDefinition:
       "ONI ist der dreimonatige gleitende Mittelwert der SST-Anomalie in der Niño-3.4-Region (5°N–5°S, 120°W–170°W), Basis 1991–2020.",
+  },
+  "elNinoExplainer": {
+    "profilesTitle": "Ein Ozean, zwei Gesichter",
+    "profilesSubtitle": "Anomalie der Meeresoberflächentemperatur entlang des Äquators, von Indonesien bis Südamerika. Links: Juli 2025, der Pazifik war neutral. Rechts: Oktober 2026, mitten im Ereignis. Der dunkelrote Buckel rechts ist El Niño selbst – der östliche Pazifik, normalerweise das kälteste offene Ozeangebiet der Erde, liegt 3–4 °C über dem Normalwert.",
+    "profilesNormalLabel": "Neutraler Pazifik",
+    "profilesNinoLabel": "El Niño",
+    "profilesNote": "Beide Kurven sind echte Messungen aus NOAA ERSSTv5, über fünf Monate geglättet. Im neutralen Zustand liegt die Warmwasserkammer im Westen; bei El Niño ist die Wärme nach Osten gewandert, bis an die Küste Südamerikas.",
+    "axisLongitude": "Entlang des Äquators",
+    "travelTitle": "Dem warmen Wasser bei der Reise zusehen",
+    "travelSubtitle": "Ziehe den Regler, um jeden Monat seit Januar 1950 zu durchlaufen. Jeder Balken ist ein Längenschnitt des äquatorialen Pazifiks; rot ist wärmer als normal, blau kühler. Der warme Klecks, der über das gesamte Becken nach Osten wandert, ist der Motor jedes El Niño.",
+    "travelAria": "Anomalie der Meeresoberflächentemperatur am Äquator für den ausgewählten Monat",
+    "travelSliderAria": "Monat auswählen",
+    "travelWarm": "wärmer als normal",
+    "travelCool": "kühler als normal",
+    "travelNote": "Probiere November 1997, Januar 1983 oder Oktober 2026, um die drei stärksten Ereignisse zu sehen. Bei starken El Niños wird der Osten tiefrot, während der Westen leicht blau wird – der Warmwasserkern ist wirklich umgezogen.",
+    "scatterTitle": "Derselbe Ozean, wärmerer Planet",
+    "scatterSubtitle": "Jeder Punkt ist ein starkes El-Niño-Ereignis: horizontal sein ONI-Höchstwert, vertikal die globale Temperaturanomalie im selben Moment (NASA GISTEMP). Punkt für Details berühren; die Punktgröße entspricht der Dauer des Ereignisses.",
+    "scatterAria": "ONI-Höchstwert gegenüber globaler Temperaturanomalie für acht starke El-Niño-Ereignisse",
+    "scatterXAxis": "ONI-Höchstwert (°C)",
+    "scatterYAxis": "Globale Temperaturanomalie (°C)",
+    "scatterNote": "Lies die Verschiebung von links nach rechts: Ereignisse von nahezu gleicher Stärke treffen heute auf einen Planeten, der 1 °C wärmer ist als in den 1970ern. El Niño ist nicht stärker geworden – das Fundament darunter ist gestiegen.",
+    "sourceNote": "Daten: NOAA-CPC-Ozeanischer-Niño-Index und Southern Oscillation Index, NOAA ERSSTv5-Meeresoberflächentemperaturen, NASA GISTEMP v4 globale Temperaturanomalien. Alle Werte sind direkte Beobachtungen; Verarbeitungshinweise liegen im Repository.",
   },
 } satisfies Dictionary
 

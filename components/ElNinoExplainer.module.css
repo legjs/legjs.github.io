@@ -1,0 +1,194 @@
+.root {
+  --el-border: #e4e4e7;
+  --el-surface: #ffffff;
+  --el-surface-2: #fafafa;
+  --el-text: #18181b;
+  --el-muted: #71717a;
+  --el-faint: #a1a1aa;
+  --el-red: #b91c1c;
+  --el-blue: #1d4ed8;
+  --el-neutral: #a1a1aa;
+  margin-block: 3rem 4rem;
+  scroll-margin-top: 6rem;
+  color: var(--el-text);
+}
+
+:global(.dark) .root {
+  --el-border: #27272a;
+  --el-surface: #09090b;
+  --el-surface-2: #111113;
+  --el-text: #e4e4e7;
+  --el-muted: #a1a1aa;
+  --el-faint: #52525b;
+  --el-red: #f87171;
+  --el-blue: #60a5fa;
+  --el-neutral: #52525b;
+}
+
+.panel {
+  border: 1px solid var(--el-border);
+  border-radius: 0.9rem;
+  background: var(--el-surface);
+  padding: 1.1rem 1.2rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.blockTitle {
+  margin: 0.2rem 0 0;
+  font-size: 1rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.blockSubtitle {
+  margin: 0.3rem 0 0.9rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--el-muted);
+  max-width: 42rem;
+}
+
+.chartWrap {
+  position: relative;
+  width: 100%;
+}
+
+.chartWrap svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.profileGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.profileCard {
+  border: 1px solid var(--el-border);
+  border-radius: 0.6rem;
+  padding: 0.6rem 0.6rem 0.4rem;
+  background: var(--el-surface-2);
+}
+
+.profileLabel {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0 0 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--el-muted);
+}
+
+.profileValue {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+
+.note {
+  margin: 0.6rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--el-faint);
+  max-width: 46rem;
+}
+
+.sliderRow {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 0.8rem;
+  font-size: 0.8125rem;
+  color: var(--el-muted);
+}
+
+.slider {
+  flex: 1;
+  accent-color: var(--el-red);
+}
+
+.sliderMonth {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-top: 0.7rem;
+  font-size: 0.75rem;
+  color: var(--el-muted);
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.swatch {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 0.15rem;
+  flex: none;
+}
+
+.scatterWrap svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.scatterDot {
+  cursor: pointer;
+}
+
+.scatterLabel {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 9px;
+  fill: var(--el-muted);
+}
+
+.scatterLabelActive {
+  font-weight: 700;
+  fill: var(--el-text);
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  z-index: 10;
+  background: var(--el-surface);
+  border: 1px solid var(--el-border);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+  padding: 0.45rem 0.6rem;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  white-space: nowrap;
+  transform: translate(-50%, -110%);
+}
+
+.tooltipValue {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 650;
+}
+
+.sourceNote {
+  margin-top: 0.9rem;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--el-faint);
+}
+
+@media (max-width: 640px) {
+  .profileGrid {
+    grid-template-columns: 1fr;
+  }
+}

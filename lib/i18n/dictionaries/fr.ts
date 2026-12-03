@@ -51,6 +51,7 @@ const dict = {
     "interactiveChargingHeading": "Carte interactive et rapport",
     "interactiveHkEvHeading": "La carte des bornes de recharge publiques de Hong Kong",
     "interactiveElNinoHeading": "L'explorateur ENSO",
+    "interactiveElNinoExplainerHeading": "Voir El Niño par vous-même",
   },
   "explorer": {
     "searchLabel": "Trouvez quelque chose à lire",
@@ -292,6 +293,28 @@ const dict = {
     sourceBuilt: "Construit le",
     sourceDefinition:
       "L'ONI est la moyenne mobile sur trois mois de l'anomalie de température de surface dans la région Niño 3.4 (5°N–5°S, 120°O–170°O), base 1991–2020.",
+  },
+  "elNinoExplainer": {
+    "profilesTitle": "Un océan, deux tempéraments",
+    "profilesSubtitle": "Anomalie de température de surface le long de l'équateur, de l'Indonésie à l'Amérique du Sud. À gauche : juillet 2025, le Pacifique était neutre. À droite : octobre 2026, en plein événement. Le renflement rouge foncé à droite, c'est El Niño lui-même – le Pacifique est, normalement la zone océanique ouverte la plus froide du globe, se retrouve 3 à 4 °C au-dessus de la normale.",
+    "profilesNormalLabel": "Pacifique neutre",
+    "profilesNinoLabel": "El Niño",
+    "profilesNote": "Les deux courbes proviennent d'observations réelles de NOAA ERSSTv5, lissées sur cinq mois. En situation neutre, la piscine d'eau chaude est à l'ouest ; pendant El Niño, elle a migré vers l'est, jusqu'à la côte sud-américaine.",
+    "axisLongitude": "Le long de l'équateur",
+    "travelTitle": "Regarder l'eau chaude voyager",
+    "travelSubtitle": "Faites glisser le curseur pour parcourir chaque mois depuis janvier 1950. Chaque barre est une tranche de longitude du Pacifique équatorial ; rouge signifie plus chaud que la normale, bleu plus froid. La tache chaude qui glisse vers l'est à travers tout le bassin est le moteur de chaque El Niño.",
+    "travelAria": "Anomalie de température de surface équatoriale pour le mois sélectionné",
+    "travelSliderAria": "Choisir le mois",
+    "travelWarm": "plus chaud que la normale",
+    "travelCool": "plus froid que la normale",
+    "travelNote": "Essayez novembre 1997, janvier 1983 ou octobre 2026 pour voir les trois événements les plus forts. Lors des grands El Niños, l'est vire au rouge profond tandis que l'ouest devient légèrement bleu – la piscine chaude a réellement déménagé.",
+    "scatterTitle": "Même océan, planète plus chaude",
+    "scatterSubtitle": "Chaque point est un fort événement El Niño : en abscisse son pic d'ONI, en ordonnée l'anomalie de température mondiale au même moment (NASA GISTEMP). Survolez ou touchez un point pour les détails ; la taille du point reflète la durée de l'événement.",
+    "scatterAria": "Pic d'ONI comparé à l'anomalie de température mondiale pour huit forts événements El Niño",
+    "scatterXAxis": "Pic d'ONI (°C)",
+    "scatterYAxis": "Anomalie de température mondiale (°C)",
+    "scatterNote": "Lisez la dérive de gauche à droite : des événements de force presque identique tombent aujourd'hui sur une planète 1 °C plus chaude que dans les années 1970. El Niño n'est pas devenu plus fort – c'est le socle sous lui qui s'est élevé.",
+    "sourceNote": "Données : indice océanique Niño et indice d'oscillation australe de la NOAA CPC, températures de surface NOAA ERSSTv5, anomalies de température mondiale NASA GISTEMP v4. Toutes les valeurs sont des observations directes ; les notes de traitement sont dans le dépôt.",
   },
 } satisfies Dictionary
 
