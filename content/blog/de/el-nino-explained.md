@@ -1,84 +1,131 @@
 ---
-title: "El Niño, bildlich erklärt"
-description: "Was El Niño wirklich ist, in klarer Sprache und echten Daten: beobachten, wie warmes Wasser über den äquatorialen Pazifik wandert, wie die Atmosphäre innerhalb einer Saison reagiert – und warum ein gleich starkes Ereignis heute auf einem heißeren Planeten landet als 1972."
-date: "2026-12-03"
+title: "El Niño, ganz einfach erklärt"
+description: "Ohne Fachwörter, ohne Formeln: eine Geschichte über warmes Wasser, verschwundene Fische und darüber, warum eine Wasserfläche im Pazifik entscheidet, ob Indonesien brennt oder Peru überflutet. Mit drei interaktiven Grafiken zum Ausprobieren."
+date: "2026-12-04"
+updated: "2026-12-04"
 tags: ["climate", "data-visualization", "enso"]
 featured: true
 interactive: "el-nino-explained"
 translationOf: "el-nino-explained"
 faq:
   - q: "Was ist El Niño in einem Satz?"
-    a: "El Niño ist eine Phase des pazifischen Klimazyklus, bei der ein großer Bereich des äquatorialen Pazifiks über Monate mehrere Grad wärmer als normal bleibt und dadurch Wettermuster weltweit umordnet."
-  - q: "Wie oft tritt El Niño auf?"
-    a: "Ereignisse erscheinen typischerweise alle zwei bis sieben Jahre und dauerten etwa acht bis zwölf Monate. Seit 1950 hat NOAAs Oceanic Niño Index 28 eigenständige El-Niño-Episoden erfasst."
-  - q: "Ist El Niño dasselbe wie die globale Erwärmung?"
-    a: "Nein. El Niño ist eine natürliche, sich wiederholende Schwankung, die vorübergehend ein paar Zehntelgrad auf den langfristigen Erwärmungstrend aufsetzt. Der Trend selbst wird nicht von El Niño erzeugt – die interaktive Grafik in diesem Artikel zeigt, dass starke Ereignisse auf einer stetig heißeren Basis landen."
-  - q: "Wie wird El Niño gemessen?"
-    a: "NOAA verfolgt die Meeresoberflächentemperatur in der Niño-3.4-Region des äquatorialen Pazifiks und veröffentlicht den Oceanic Niño Index: einen gleitenden Dreimonatsdurchschnitt. El Niño gilt, solange er bei +0,5 °C oder darüber bleibt."
+    a: "Eine riesige Fläche warmen Wassers im tropischen Pazifik wandert etwa ein Jahr lang nach Osten, und das Wetter der ganzen Welt rückt neu."
+  - q: "Warum heißt es El Niño?"
+    a: "Es ist Spanisch für „der kleine Junge“ – peruanische Fischer bemerkten, dass das warme Wasser (und der schlechte Fang) um Weihnachten herum kam, und nannten es nach dem Christkind."
+  - q: "Beeinflusst El Niño mein Wetter?"
+    a: "Wahrscheinlich, indirekt: Es verschiebt Wahrscheinlichkeiten – manche Regionen werden monatelang feuchter oder trockener als sonst. Einzelne Stürme erzeugt es nicht."
+  - q: "Wird El Niño durch den Klimawandel verursacht?"
+    a: "Nein – es gibt ihn seit Jahrtausenden. Aber der Klimawandel lässt jedes El Niño auf einem heißeren Planeten stattfinden, deshalb brechen seine warmen Jahre heute Rekorde."
 ---
 
-**Kurzfassung:** El Niño ist kein Sturm und keine Jahreszeit – es ist eine riesige Fläche warmen Wassers im äquatorialen Pazifik, die verschiebt, wohin Regen und Wärme auf der Welt strömen. Die interaktiven Grafiken unten basieren auf echten NOAA- und NASA-Beobachtungen: Ziehe den Regler, um dem warmen Wasser bei der Reise nach Osten zuzusehen, vergleiche einen neutralen Monat mit Oktober 2026 und verstehe, warum ein gleich starkes El Niño heute auf einem Planeten ankommt, der etwa 1 °C wärmer ist als in den 1970ern. Im Moment läuft ein starkes Ereignis: Der Index für Oktober 2026 liest **+2,46 °C** – der zweithöchste Wert in 77 Jahren Aufzeichnungen.
+**Kurzfassung:** Alle paar Jahre gleitet eine Fläche warmen Wassers im tropischen Pazifik – größer als die USA – rund 16.000 km nach Osten Richtung Südamerika und bleibt dort etwa ein Jahr. Dieses wandernde warme Wasser verschiebt Regen und Dürre über die halbe Welt: Perus Fischer gehen leer aus, Indonesien und Australien trocknen aus und brennen, Peru wird überflutet, und der ganze Planet wird ein Jahr lang messbar wärmer. Die Grafiken unten lassen Sie das mit echten Daten *zusehen* – kein naturwissenschaftliches Vorwissen nötig.
 
-## Das einfachstmögliche Bild
+## Vier Fischer in einer Weihnachtsnacht
 
-Stell dir den tropischen Pazifik als eine sehr lange Badewanne vor, 16.000 Kilometer breit, von Indonesien bis zur Küste Südamerikas. Im üblichen Zustand hält das westliche Ende eine riesige Kammer sehr warmen Wassers – der größte Speicher warmen Oberflächenwassers des Planeten. Das östliche Ende, vor Peru und Ecuador, ist seltsam kalt, weil dort tiefes, nährstoffreiches Wasser an die Oberfläche aufquillt. Sonne und Wind halten diese Ordnung Jahr für Jahr aufrecht.
+Es ist 1972, wenige Tage vor Weihnachten. Vor dem Hafen von Chimbote, Peru, laufen die Boote ein – mit fast leeren Netzen.
 
-Das ist „normal". El Niño ist das, was passiert, wenn die Ordnung versagt. Aus Gründen, die Forschung noch verfeinert, beginnt die Warmwasserkammer im Westen nach Osten zu wandern. Wochen später erreicht sie die Mitte des Beckens. Monate später drückt sie gegen Südamerika, und das kälteste offene Ozeangebiet der Erde ist zum wärmsten Teil der Tropen geworden.
+Seit Generationen ist dies das reichste Fischrevier der Erde. Kaltes Wasser steigt aus der Tiefe auf und bringt Nährstoffe; die Nährstoffe ernähren Plankton, das Plankton Milliarden von Anchovetas, und die Anchovetas ernähren Fische, Vögel und rund zehn Millionen Menschen. Perus Anchoveta-Fischerei lieferte allein einst ein Drittel aller weltweit gegessenen Fische.
 
-Das ist das gesamte Phänomen. Alles andere – Überschwemmungen in Peru, Dürre in Indonesien, ein mildere Winter in Kanada, mehr Taifune nahe Hawaii – ist eine Folge dieser wandernden warmen Wasserfläche.
+Doch seit Monaten benimmt sich das Meer seltsam. Es ist warm – unangenehm warm, wie Badewasser, wo es wie ein Kalttauchbecken sein sollte. Die Fische sind in tiefere, kühlere Schichten verschwunden. Auf den Inseln verhungern Seevögel. Und Regen fällt auf eine Küstenwüste, die fast nie Regen sieht – Straßen weggespült, wo sich niemand an ein Hochwasser erinnert.
+
+Die Fischer hatten einen Namen für diesen Fluch, der um Weihnachten kam: **El Niño** – „der kleine Junge“, das Christkind. Sie wussten nicht, was ihn verursachte. Sie wussten nur: Wird das Meer um Weihnachten warm, verschwinden die Fische, und die Wüste blüht im Regen.
+
+Ozeanografen brauchten noch Jahrzehnte, um die ganze Maschinerie zu verstehen. Was sie fanden, folgt hier – in klarem Deutsch, ohne Formeln.
+
+## Der Pazifik hat zwei normale Gesichter
+
+Stellen Sie sich den tropischen Pazifik als eine riesige Badewanne vor, von Asien bis Südamerika – breiter als die Strecke Paris–New York und zurück.
+
+**Im gewöhnlichen Zustand** hat sie eine sture Doppel-Natur:
+
+- Das **Westende** (bei Indonesien und Australien) ist wie ein gigantischer Topf warmer Suppe. Die Sonne brennt darauf, warmes Wasser staut sich – der größte Speicher warmen Oberflächenwassers des Planeten.
+- Das **Ostende** (vor Peru) ist wie ein Kühlschrank. Beständige Passatwinde blasen wie ein Förderband von Ost nach West und schieben das erwärmte Oberflächenwasser *weg* Richtung Asien. Vor Peru steigt kaltes, nährstoffreiches Wasser aus der Tiefe nach. Genau dieses Aufsteigen macht das Revier so fischreich.
+
+Also: warme Suppe im Westen, kalte Vorratskammer im Osten, Passate als Förderband. Das ist die „Normale“, die das System seit Jahrtausenden bevorzugt.
+
+**El Niño ist das, was passiert, wenn das Förderband stehen bleibt.**
+
+Warum genau die Passate schwächer werden, debattieren Forscher noch – aber die Folge ist klar: Die im Westen gestaute warme Suppe hat keinen Halt mehr. Sie schwappt nach Osten zurück, langsam, Woche um Woche, wie Wasser in einer gekippten Badewanne, das seinen Spiegel sucht.
+
+In etwa sechs Monaten wandert das warme Wasser über die gesamte Breite des Pazifiks. Der kalte Aufstieg vor Peru – der Fisch-Vorratskeller – wird abgeschaltet. Die Wüstenküste bekommt die warme, feuchte Luft, die sie fast nie bekommt. Und die Fischer finden keine Fische mehr.
+
+Das ist El Niño. Das ist alles. Alles Weitere in diesem Artikel sind nur Folgen dieser einen Schwapp-Bewegung.
 
 <!-- interactive:el-nino-explained -->
 
-## Eine Definition, präzise genug zum Messen
+Die drei Bedienfelder oben zeigen das mit echten Messungen:
 
-„Ein Bereich warmen Wassers" genügt Wissenschaftlern nie, deshalb führt NOAA eine laufende Zahl. Jeden Monat mittelt es die Meeresoberflächentemperatur in einem bestimmten Kasten des äquatorialen Pazifiks – der Niño-3.4-Region zwischen 5°N und 5°S sowie 120°W und 170°W – und vergleicht sie mit dem Durchschnitt desselben Dreimonatsfensters von 1991–2020. Das Ergebnis ist der Oceanic Niño Index, kurz ONI.
+1. **Zwei Profile nebeneinander** – die Wassertemperatur am Äquator, in einem neutralen Monat und in einem Rekord-El-Niño-Monat. Der dunkelrote Bauch warmen Wassers sitzt links bei Indonesien und ist rechts nach Südamerika gewandert.
+2. **Der Regler** – ziehen Sie ihn durch jeden Monat seit 1950 und beobachten Sie die Farben am Äquator. Rot ist wärmer als normal, blau kühler. Probieren Sie November 1997: ein kompletter Ozean, der sich neu sortiert.
+3. **Die Punktwolke** – jedes starke El Niño der Geschichte, seine Stärke gegen die Planetentemperatur im selben Moment. Warum die Punkte nach oben driften, klären wir gleich.
 
-- ONI bei oder über **+0,5 °C** → El Niño
-- ONI bei oder unter **−0,5 °C** → La Niña, das kalte Gegenstück
-- alles dazwischen → neutral
+## Gut, aber warum ändert eine warme Fläche im Pazifik MEIN Wetter?
 
-Seit 1950 hat diese pragmatische Schwelle 921 überlappende Dreimonatssaisons klassifiziert: 235 El Niño, 238 La Niña, 448 neutral. Episoden dauern typischerweise etwa acht bis zwölf Monate und kehren alle zwei bis sieben Jahre zurück; der Datensatz enthält 28 eigenständige El-Niño-Episoden.
+Das ist der Teil, den die meisten Artikel auslassen – und der spannendste.
 
-## Die Atmosphäre ist die andere Hälfte der Geschichte
+Warmes Ozeanwasser verdunstet schnell. Verdunstendes Wasser wird zu hohen Regenwolken. Wo also die warme Fläche liegt, sitzt eine gewaltige **Regenfabrik**.
 
-Der warme Fleck wäre weniger wichtig, wenn die Luft darüber ihn ignorieren würde. Sie tut das Gegenteil. Wärmt sich der östliche Pazifik, steigt die Verdunstung, Konvektion zündet, und die größte aufsteigende Luftzone des Planeten verlagert sich vom westlichen Pazifik in die Mitte und den Osten. Der Regen, auf den Indonesien und Australien gesetzt haben, fällt stattdessen übers Meer. Das Druck-Wippe zwischen Tahiti und Darwin kippt – Wissenschaftler verfolgen sie mit dem Southern Oscillation Index, der über den vollen Datensatz mit **−0,73** mit dem Ozeanindex korreliert.
+**Normalerweise** steht diese Fabrik über Indonesien und dem westlichen Pazifik – deshalb wachsen dort Regenwälder. **Während El Niño** zieht die Fabrik buchstäblich um: Tausende Kilometer nach Osten, aufs offene Meer, wo niemand den Regen braucht.
 
-Auch die Temperatur des Planeten bemerkt es. Korreliert man die globale Temperaturreihe mit dem ONI, ist der stärkste Zusammenhang bei einem Versatz von etwa **zwei Monaten**, mit abklingender Wirkung im Folgejahr. Zwei Monate – so lange braucht ein pazifischer Fleck ungefähr, um die mittlere Oberflächentemperatur des gesamten Planeten zu bewegen – typischerweise um ein paar Zehntelgrad während eines starken Ereignisses.
+Und die Luft, die über der Regenfabrik *aufsteigt*, muss irgendwo anders wieder absinken. Sinkende Luft bedeutet klaren Himmel und keinen Regen. Die Regionen, die ihre Regenfabrik verloren haben – Indonesien, Australien, Teile Indiens, das südliche Afrika, Nordostbrasilien – rutschen oft in die **Dürre**. Nicht immer, aber die Wahrscheinlichkeit kippt deutlich.
 
-## Acht starke Ereignisse, ein unbequemes Muster
+Und es hört nicht auf. Der Pazifik ist so groß, dass seine Umordnung die Jetstreams schiebt – die höhenluftigen „Windflüsse“, die das Wetter um den Globus lotsen. Denken Sie an einen Gartenschlauch: Knicken Sie ihn auf einer Seite der Erde, spritzt das Wasser auf der anderen Seite anders. Deshalb spüren selbst entfernte Orte wie der Süden der USA, Ostafrika und Japan den Nachhall.
 
-Acht Episoden seit 1950 haben ihren Höhepunkt über +1,5 °C erreicht. Stellt man ihre Ozeanstärke der globalen Temperatur im selben Moment gegenüber, erscheint ein Muster, das mit dem Ozean selbst nichts zu tun hat:
+Konkret, in einem typischen starken El-Niño-Jahr:
 
-| Ereignis | ONI-Höhepunkt | Globale Anomalie im Höhepunkt |
+| Ort | Was meistens passiert | Warum |
 |---|---|---|
-| 1957–58 | +1,69 °C | +0,39 °C |
-| 1965 | +1,82 °C | −0,06 °C |
-| 1972–73 | +1,84 °C | +0,02 °C |
-| 1982–83 | +2,14 °C | +0,53 °C |
+| Peru, Ecuador | Schwere Überschwemmungen in der Küstenwüste | Das warme Meer speist Küstenluft mit Feuchte |
+| Indonesien, Australien | Dürre, Buschfeuer, Ernteausfälle | Die Regenfabrik ist weggezogen |
+| Indien | Manchmal schwächerer Monsun | Das globale Windmuster wird angestoßen |
+| Süden der USA | Kühlerer, feuchterer Winter | Der Pazifik-Jetstream rückt nach Süden |
+| Ostafrika | Oft starke Regenfälle | Die verschobenen Winde laufen dort zusammen |
+| Atlantik-Hurrikane | Meist weniger | Windscherung zerreißt Stürme |
+| Ganzer Planet | ~0,3–0,5 °C wärmer für ein Jahr | Der Ozean gibt gespeicherte Wärme ab |
+
+Beachten Sie die Wörter „meistens“: El Niño ist keine Wettervorhersage, sondern ein gezinkter Würfel. Das Wetter würfelt weiter jeden Tag; El Niño macht nur manche Ergebnisse wahrscheinlicher.
+
+## Wie misst man „eine warme Wasserfläche“?
+
+Seit 1950 führt NOAA eine besessene Aufzeichnung. Die monatliche Kennzahl heißt **Oceanic Niño Index (ONI)**, und das ist alles, was Sie wissen müssen:
+
+- Nimm die Meeresoberflächentemperatur in einem bestimmten Kasten des äquatorialen Pazifiks (die „Niño-3.4-Region“, zwischen Indonesien und Peru – genau das zeigen die Grafiken oben).
+- Vergleiche sie mit dem üblichen Durchschnitt derselben Jahreszeit an derselben Stelle.
+- Mindestens **+0,5 °C wärmer** über mehrere Monate → offiziell El Niño.
+- Mindestens **−0,5 °C kühler** → seine kalte Schwester **La Niña** („das kleine Mädchen“): das Förderband läuft *schneller*, Perus Kühlraum ist extra produktiv, Indonesien extra nass.
+
+Seit 1950 verbrachte der Pazifik rund ein Viertel der Zeit im El-Niño-Modus, ein Viertel im La-Niña-Modus, die Hälfte neutral. Episoden dauern etwa ein bis zwei Jahre und kehren alle zwei bis sieben Jahre zurück – ein langsamer, riesiger Herzschlag.
+
+## Acht große in 77 Jahren
+
+Nicht jedes El Niño ist gleich stark. Acht seit 1950 waren wirklich *stark*. Stellt man sie in eine Reihe, fällt etwas Seltsames auf:
+
+| Ereignis | Ozeanstärke (ONI-Höchstwert) | Planetentemperatur in dem Moment |
+|---|---|---|
+| 1972–73 | +1,84 °C | etwa normal |
+| 1982–83 | +2,14 °C | +0,53 °C über Basis |
 | 1997–98 | +2,37 °C | +0,59 °C |
 | 2015–16 | +2,59 °C | +1,17 °C |
 | 2023–24 | +1,99 °C | +1,35 °C |
 | 2026 | +2,46 °C | +1,39 °C |
 
-Die Ozeanseite der Tabelle springt ohne klaren Trend umher. Die Planetenseite steigt beständig. Die Ereignisse 1972–73 und 2023–24 waren im Ozean fast gleich stark – +1,84 gegenüber +1,99 – doch das Ereignis 2023–24 lief global etwa 1,3 °C heißer. Dieser Unterschied ist nicht El Niño. Das ist der Erwärmungstrend, auf dem El Niño reitet.
+Betrachten Sie die Spalten getrennt. Die Ozeanspalte zeigt keinen Trend – große Ereignisse gab es immer. Die Planetenspalte steigt beständig. Das ist der Fingerabdruck eines Hintergrundtrends ohne Bezug zum Pazifik: **der globale Erwärmung**.
 
-Deshalb zählt das laufende Ereignis, obwohl es „nur" das zweitstärkste der Geschichte ist. Sein Peak von +2,46 °C in ASO 2026 liegt auf der heißesten je gemessenen Basis – deshalb ist die globale Anomalie von +1,42 °C im August 2026 der höchste aller Peak-Werte in der Tabelle.
+So stellen Sie es sich vor: El Niño ist eine Welle, der Klimawandel ist ein steigender Meeresspiegel. Die Welle ist nicht größer geworden. Aber weil das Meer darunter gestiegen ist, erreicht jede neue Wellenspitze eine höhere Marke. Das Ereignis 2023–24 war als El Niño nur mittel – doch weil es auf den heißesten je gemessenen Planeten traf, brach 2023 alle globalen Temperaturrekorde. Gleiche Welle, höheres Meer.
 
-## Drei Mythen zum Ausmustern
+Deshalb zählt das laufende Ereignis (2026, Spitze +2,46 °C, das zweitstärkste der Geschichte), obwohl es „nur“ Nummer zwei ist: Es stapelt sich auf der höchsten Basis im Datensatz – deshalb waren die letzten Monate die heißesten je gemessenen.
 
-**„El Niño bedeutet schlechtes Wetter bei uns."** Manchmal. Regionale Effekte sind real und gut dokumentiert – feuchter an der Westküste Südamerikas, trockener in Indonesien und Teilen Australiens, insgesamt wärmer – aber keine zwei Ereignisse verteilen ihre Folgen identisch, und andere Klimamuster können das El-Niño-Signal in einer Region überlagern.
+## Drei verbreitete Irrtümer
 
-**„El Niño verursacht die globale Erwärmung."** Zeitlich ist es umgekehrt. El Niño stapelt vorübergehend zusätzliche Wärme auf den langfristigen Trend; endet das Ereignus, entfällt der Buckel. Der Trend selbst wird von Treibhausgasen angetrieben, nicht vom Pazifik.
+**„El Niño hat diesen bestimmten Sturm verursacht.“** Fast nie eine faire Behauptung. El Niño verschiebt Wahrscheinlichkeiten über Monate und Regionen; einzelne Wetterereignisse erschafft es nicht.
 
-**„La Niña ist die Absage von El Niño."** Es ist die entgegengesetzte Phase derselben Schwingung – der östliche Pazifik kühler als normal, die meisten regionalen Folgen spiegelbildlich. La-Niña-Episoden waren genauso häufig (28 Episoden, 238 Saisons gegenüber 235) und einzeln länger: Die längste La Niña lief 24 Saisons in Folge, von 1998 bis 2000.
+**„El Niño wird vom Klimawandel verursacht.“** Das Phänomen ist uralt – peruanische Fischer benannten es Jahrhunderte vor der Industriellen Revolution. Der Klimawandel hebt den Boden: Jedes heutige El Niño spielt sich auf einem wärmeren Planeten ab als seine historischen Vorfahren.
+
+**„La Niña annulliert El Niño.“** Es sind zwei Phasen derselben Schwingung, wie Einatmen und Ausatmen. La Niña ist die kalte Phase: das Förderband schneller, Perus Fang besser, Indonesien nasser, der Planet etwas kühler. Nach jedem El Niño folgt oft eine La Niña – die längste lief fast zwei Jahre, von 1998 bis 2000.
 
 ## Woher die Zahlen kommen
 
-Alles in den Grafiken oben ist aus vier öffentlichen Beobachtungsdatensätzen berechnet, ohne Modelldaten: ONI und Southern Oscillation Index vom NOAA Climate Prediction Center, Meeresoberflächentemperaturen aus NOAA ERSSTv5 und die globale Temperatur aus NASA GISTEMP v4. Build-Skript, Quell-URLs und Verarbeitungsschritte liegen im Repository – keine Zahl auf dieser Seite ist erfunden oder geschätzt.
-
-Ein Vorbehalt: Die ONI-Basis ist der Durchschnitt von 1991–2020, der bereits Jahrzehnte der Erwärmung enthält. Der Index misst, wie weit der Pazifik von einem *jüngeren* Normalwert abweicht – nützlich für Prognosen, aber beim Vergleich über Jahrzehnte zu bedenken.
-
-Wer die tiefere, technischere Version derselben Geschichte will – den vollen 921-Saisons-Explorer mit Äquatorialprofil und Versatzanalyse – liest [Siebenundsiebzig Jahre El Niño, gelesen aus Daten](/de/blog/el-nino-history-in-data/).
+Jede Zahl in diesem Artikel stammt direkt aus öffentlichen Beobachtungsdatensätzen – NOAAs Oceanic Niño Index und Southern Oscillation Index, NOAAs ERSSTv5-Analyse der Meeresoberflächentemperatur und NASAs GISTEMP-Temperaturreihe. Keine Modellsimulationen. Der VerarbeitungCode liegt offen im [Repository](https://github.com/zulezhe/zulezhe.github.io). Die Hardcore-Datenversion der Geschichte – 921 Saisons, Äquatorialanimation, Versatzanalyse – finden Sie im [Begleitartikel](/de/blog/el-nino-history-in-data/).
 
 ## Quellen
 
