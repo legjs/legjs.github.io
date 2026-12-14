@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-14",
   "sources": [
     {
       "id": "oni",
       "name": "Oceanic Nino Index (ONI)",
       "publisher": "NOAA Climate Prediction Center",
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
-      "accessed": "2026-12-01",
-      "period": "1950-01 to 2026-09",
+      "accessed": "2026-12-14",
+      "period": "1950-01 to 2026-10",
       "variable": "3-month running mean SST anomaly in the Nino 3.4 region, base period 1991-2020",
       "note": "El Nino is ONI >= +0.5 C; La Nina is ONI <= -0.5 C."
     },

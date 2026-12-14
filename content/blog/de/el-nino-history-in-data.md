@@ -1,6 +1,6 @@
 ---
 title: "Siebenundsiebzig Jahre El Niño, aus den Daten gelesen"
-description: "921 überlappende Dreimonats-Saisons des Oceanic Niño Index, von DJF 1950 bis ASO 2026: jede Phasen-Kippe, die zehn stärksten Ereignisse, das äquatoriale Temperaturprofil und wie die globale Temperatur dem Pazifik mit rund zwei Monaten Folgt."
+description: "922 überlappende Dreimonats-Saisons des Oceanic Niño Index, von DJF 1950 bis SON 2026: jede Phasen-Kippe, die zehn stärksten Ereignisse, das äquatoriale Temperaturprofil und wie die globale Temperatur dem Pazifik mit rund zwei Monaten Folgt."
 date: "2026-11-30"
 tags: ["climate", "data-visualization", "enso", "projects"]
 featured: true
@@ -10,7 +10,7 @@ translationOf: "el-nino-history-in-data"
 
 Fragt ein Dutzend Menschen, was El Niño ist, und ihr erhaltet ein Dutzend Antworten über Wetter: Überschwemmungen hier, Dürren dort, ein warmer Winter oder eine schlechte Fischsaison. Das sind alles Folgewirkungen. Die Sache selbst ist klein und konkret – eine Meereszone von wenigen Breitengraden Breite mitten im äquatorialen Pazifik, wärmer oder kühler als sonst.
 
-Diese Zone wird seit 1950 ununterbrochen gemessen. Dieser Artikel legt die ganze Messreihe an einen Ort: 921 überlappende Dreimonats-Saisons des Oceanic Niño Index (ONI), den Southern Oscillation Index, den die Atmosphäre parallel führt, die globale Temperaturreihe und das Profil der Meeresoberflächentemperatur entlang des Äquators. Alles unten ist aus öffentlichen NOAA- und NASA-Dateien erzeugt – keine Reanalyse, keine Modellausgaben, nur Beobachtungen.
+Diese Zone wird seit 1950 ununterbrochen gemessen. Dieser Artikel legt die ganze Messreihe an einen Ort: 922 überlappende Dreimonats-Saisons des Oceanic Niño Index (ONI), den Southern Oscillation Index, den die Atmosphäre parallel führt, die globale Temperaturreihe und das Profil der Meeresoberflächentemperatur entlang des Äquators. Alles unten ist aus öffentlichen NOAA- und NASA-Dateien erzeugt – keine Reanalyse, keine Modellausgaben, nur Beobachtungen.
 
 <!-- interactive:el-nino-history-in-data -->
 
@@ -18,13 +18,13 @@ Diese Zone wird seit 1950 ununterbrochen gemessen. Dieser Artikel legt die ganze
 
 Die Definition ist schnörkellos. Nimm die Meeresoberflächentemperatur in der Niño-3.4-Region – 5°N bis 5°S, 120°W bis 170°W –, berechne die Anomalie gegen die Basis 1991–2020, bilde einen gleitenden Mittelwert über drei überlappende Monate, und nenne es El Niño, wenn das Ergebnis bei +0,5 °C oder darüber bleibt, La Niña, wenn es bei −0,5 °C oder darunter bleibt. Alles dazwischen ist neutral.
 
-Auf die ganze Messreihe angewandt, ergibt die schnörkellose Definition ein scharfes Bild. Von den 921 Saisons seit DJF 1950 sind 235 El Niño, 238 La Niña und 448 neutral. Die fast perfekte Symmetrie ist kein Zufall: El Niño und La Niña sind zwei Zustände derselben Oszillation, keine getrennten Phänomene. Jedes trat in 28 getrennten Episoden auf, und keines verlässt die Bühne gern schnell – die längste El-Niño-Folge hielt 20 Saisons in Folge, die längste La Niña 24.
+Auf die ganze Messreihe angewandt, ergibt die schnörkellose Definition ein scharfes Bild. Von den 922 Saisons seit DJF 1950 sind 236 El Niño, 238 La Niña und 448 neutral. Die fast perfekte Symmetrie ist kein Zufall: El Niño und La Niña sind zwei Zustände derselben Oszillation, keine getrennten Phänomene. Jedes trat in 28 getrennten Episoden auf, und keines verlässt die Bühne gern schnell – die längste El-Niño-Folge hielt 20 Saisons in Folge, die längste La Niña 24.
 
-Die laufende Saison ist keine Fußnote. ASO 2026, der jüngste Wert der Messreihe, liest sich **+2,46 °C**. Das macht das laufende Ereignis zum zweitstärksten in siebenundsiebzig Jahren Daten, nur hinter 2015–16.
+Die laufende Saison ist keine Fußnote. SON 2026, der jüngste Wert der Messreihe, liest sich **+2,73 °C**. Das macht das laufende Ereignis zum stärksten in siebenundsiebzig Jahren Daten, vor 2015–16.
 
 ## Die zehn Ereignisse, die die Messreihe prägten
 
-Zehn Episoden seit 1950 erreichten einen Peak von mindestens +1,5 °C. Nach Peak sortiert führt 2015–16 mit +2,59, das Ereignis 2026 folgt mit +2,46, dann 1997–98 mit +2,37 und 1982–83 mit +2,14. Klick im Explorer eines davon an, um seinen genauen Verlauf auf der Zeitlinie zu sehen.
+Zehn Episoden seit 1950 erreichten einen Peak von mindestens +1,5 °C. Nach Peak sortiert führt das Ereignis 2026 mit +2,73, 2015–16 folgt mit +2,59, dann 1997–98 mit +2,37 und 1982–83 mit +2,14. Klick im Explorer eines davon an, um seinen genauen Verlauf auf der Zeitlinie zu sehen.
 
 Die Peakwerte sind über Jahrzehnte vergleichbar; ihre Folgen sind es nicht. Die Tabelle im Explorer stellt jedem Peak die globale Temperaturanomalie im selben Moment gegenüber, und hier erzählt die Messreihe eine zweite Geschichte. Das Ereignis 1972–73 erreichte +1,84 °C, während der Planet nahe 0 °C gegenüber der Basis 1951–1980 lag. 2015–16 erreichte mit +2,59 etwas höher – aber gegen eine globale Anomalie von +1,17 °C, und +0,86 °C zwölf Monate später. Das Ereignis 2023–24 war noch schwächer mit +1,99, doch die Welt passierte +1,35 °C am Peak und blieb dort ein Jahr nach seinem Verblassen.
 
@@ -48,7 +48,7 @@ In einem neutralen Monat ist der äquatoriale Pazifik im Osten kühl, im Westen 
 
 ## Was die Messreihe sagen kann und was nicht
 
-Die Daten stammen aus vier Quellen: der ONI vom NOAA Climate Prediction Center, der SOI vom selben Amt, die globale Temperatur von NASA GISTEMP v4 und die äquatorialen Felder von NOAAs ERSSTv5. Alle wurden im November 2026 abgerufen; der ONI läuft bis September 2026, die äquatorialen Felder bis Oktober 2026.
+Die Daten stammen aus vier Quellen: der ONI vom NOAA Climate Prediction Center, der SOI vom selben Amt, die globale Temperatur von NASA GISTEMP v4 und die äquatorialen Felder von NOAAs ERSSTv5. Alle wurden im Dezember 2026 abgerufen; die jüngste ONI-Saison ist SON 2026 (Juli bis September), die äquatorialen Felder reichen bis Oktober 2026.
 
 Drei Grenzen sollte man im Blick behalten. Die Basisperiode des ONI selbst wandert – die Basis 1991–2020 enthält bereits Jahrzehnte der Erwärmung, also misst der Index die Abweichung des Pazifiks von einem recenten Normalzustand, nicht von einem unberührten. ERSSTv5 vor dem Satellitenzeitalter der 1950er stützt sich auf seltene Schiffsbeobachtungen. Und das laufende Ereignis ist noch im Gang: sein endgültiger Peak, seine Dauer und die Folgen für die globale Temperatur sind noch nicht Teil der Messreihe.
 
