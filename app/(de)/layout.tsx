@@ -4,6 +4,9 @@ import "../globals.css"
 import { siteConfig, absUrl } from "@/lib/site"
 import { getDictionary, localizedPath, languageAlternates } from "@/lib/i18n"
 import Header from "@/components/Header"
+import { getPostLocaleAvailability } from "@/lib/posts"
+
+const postLocales = getPostLocaleAvailability()
 import Footer from "@/components/Footer"
 import JsonLd from "@/components/JsonLd"
 
@@ -133,7 +136,7 @@ export default function ZhtwRootLayout({
         <JsonLd data={websiteJsonLd} />
         <JsonLd data={personJsonLd} />
         <a className="skip-link" href="#main-content">{t.nav.skipToContent}</a>
-        <Header locale="de" copy={t.nav} themeCopy={t.themeToggle} localeSwitcherCopy={t.localeSwitcher} />
+        <Header locale="de" copy={t.nav} themeCopy={t.themeToggle} localeSwitcherCopy={t.localeSwitcher} postLocales={postLocales} />
         <main id="main-content" tabIndex={-1} className="flex-1">{children}</main>
         <Footer copy={t.footer} />
       </body>

@@ -123,8 +123,8 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
 
             <header>
               {post.translations && <nav aria-label={t.post.languageAria} className="mb-6 flex items-center gap-2 text-sm">
-                {locales.map((loc) => {
-                  const siblingSlug = post.translations?.[loc] ?? post.translations?.en ?? post.slug
+                {locales.filter((loc) => Boolean(post.translations?.[loc])).map((loc) => {
+                  const siblingSlug = post.translations?.[loc] ?? post.slug
                   const name = localeNames[loc]
                   return (
                     <Link

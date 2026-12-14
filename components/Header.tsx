@@ -15,11 +15,13 @@ export default function Header({
   copy,
   themeCopy,
   localeSwitcherCopy,
+  postLocales,
 }: {
   locale: Locale
   copy: NavCopy
   themeCopy: Dictionary["themeToggle"]
   localeSwitcherCopy: Dictionary["localeSwitcher"]
+  postLocales: Record<string, Locale[]>
 }) {
   const pathname = usePathname() ?? "/"
   const link = (path: string) => localizedPath(locale, path)
@@ -65,7 +67,7 @@ export default function Header({
             <ThemeToggle copy={themeCopy} />
           </div>
           <div className="ml-0.5">
-            <LocaleSwitcher locale={locale} copy={localeSwitcherCopy} />
+            <LocaleSwitcher locale={locale} copy={localeSwitcherCopy} postLocales={postLocales} />
           </div>
         </nav>
       </div>

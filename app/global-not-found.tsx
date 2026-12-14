@@ -97,6 +97,7 @@ export default function GlobalNotFound() {
           copy={dict.nav}
           themeCopy={dict.themeToggle}
           localeSwitcherCopy={dict.localeSwitcher}
+          postLocales={{}}
         />
         <main id="main-content" tabIndex={-1} className="flex-1">
           <div className="mx-auto flex max-w-2xl flex-col items-start px-6 py-32">

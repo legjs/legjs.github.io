@@ -11,6 +11,25 @@ function localeDirName(locale: Locale): string {
   return locale === "en" ? "." : locale
 }
 
+/**
+ * Map of post slug to the locales that actually have that post on disk.
+ * Used by the language switcher so it never links to a page that would 404
+ * when a post exists in some languages but not others.
+ */
+export function getPostLocaleAvailability(): Record<string, Locale[]> {
+  const map: Record<string, Locale[]> = {}
+  for (const locale of locales) {
+    const dir = path.join(POSTS_DIR, localeDirName(locale))
+    if (!fs.existsSync(dir)) continue
+    for (const file of fs.readdirSync(dir)) {
+      if (!file.endsWith(".md") || file.startsWith("_")) continue
+      const slug = file.replace(/\.md$/i, "")
+      ;(map[slug] ??= []).push(locale)
+    }
+  }
+  return map
+}
+
 export interface FaqItem {
   q: string
   a: string

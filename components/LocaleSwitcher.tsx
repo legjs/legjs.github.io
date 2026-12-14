@@ -11,9 +11,11 @@ import { localeNames, localePrefixes, locales, defaultLocale, type Locale } from
 export default function LocaleSwitcher({
   locale,
   copy,
+  postLocales,
 }: {
   locale: Locale
   copy: { aria: string }
+  postLocales: Record<string, Locale[]>
 }) {
   const pathname = usePathname() || "/"
 
@@ -31,8 +33,19 @@ export default function LocaleSwitcher({
 
   const urlFor = (target: Locale): string => {
     const bare = stripPrefix(pathname)
-    if (target === defaultLocale) return bare
     const prefix = localePrefixes[target] || `/${target}`
+
+    // A post that has not been translated would 404 under a prefixed path.
+    // Send the reader to that language's blog index instead.
+    const postMatch = bare.match(/^\/blog\/([^/]+)\/?$/)
+    if (postMatch) {
+      const available = postLocales[postMatch[1]]
+      if (available && !available.includes(target)) {
+        return target === defaultLocale ? "/blog/" : `${prefix}/blog/`
+      }
+    }
+
+    if (target === defaultLocale) return bare
     return bare === "/" ? `${prefix}/` : `${prefix}${bare}`
   }
 
