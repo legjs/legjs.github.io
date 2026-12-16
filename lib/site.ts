@@ -75,6 +75,19 @@ export const siteConfig = {
     googleAnalyticsId: process.env.NEXT_PUBLIC_GA_ID ?? "G-Z8XEE5MVPC",
   },
 
+  /**
+   * Google AdSense — the loader snippet is always rendered (site ownership
+   * verification). Ad slots stay hidden until their slot ID is filled in here:
+   * create ad units in the AdSense dashboard, then paste the numeric slot IDs.
+   * Empty string = slot disabled and renders nothing.
+   */
+  adsense: {
+    client: "ca-pub-6875972076536189",
+    slotArticleTop: "",
+    slotInArticle: "",
+    slotArticleBottom: "",
+  },
+
   /** Google Search Console verification code (optional). */
   verification: {
     google: "",

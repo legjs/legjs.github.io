@@ -10,6 +10,7 @@ import EarthquakePulse from "@/components/EarthquakePulse"
 import HkEvCharging from "@/components/HkEvCharging"
 import ElNinoPulse from "@/components/ElNinoPulse"
 import ElNinoExplainer from "@/components/ElNinoExplainer"
+import AdSlot from "@/components/AdSlot"
 import TableOfContents from "@/components/TableOfContents"
 import TagList from "@/components/TagList"
 import ReadingTools from "@/components/ReadingTools"
@@ -30,6 +31,7 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
     : [post.content]
   const { html, headings: introHeadings } = await renderMarkdown(introduction)
   const { html: afterHtml, headings: afterHeadings } = await renderMarkdown(remaining.join("\n"))
+  const [midFirst, midSecond] = splitAtParagraphBoundary(html)
   const interactiveHeading =
     interactiveSlug === "europe-earthquakes-ten-years"
       ? { id: "explore-earthquakes", text: t.post.interactiveEarthquakeHeading }
@@ -186,7 +188,10 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
                 prose-code:before:content-none prose-code:after:content-none
                 prose-hr:border-zinc-200 dark:prose-hr:border-zinc-800"
             >
-              <div dangerouslySetInnerHTML={{ __html: html }} />
+              <AdSlot slot={siteConfig.adsense.slotArticleTop} label="Advertisement" />
+              <div dangerouslySetInnerHTML={{ __html: midFirst }} />
+              <AdSlot slot={siteConfig.adsense.slotInArticle} layout="fluid" label="In-article advertisement" />
+              <div dangerouslySetInnerHTML={{ __html: midSecond }} />
               {interactiveSlug === "ev-charging-europe" ? (
                 <ChargingEurope basePath={siteConfig.basePath} language={locale} />
               ) : null}
@@ -201,6 +206,7 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
               ) : null}
               {interactiveSlug === "el-nino-explained" ? <ElNinoExplainer locale={locale} /> : null}
               {afterHtml && <div dangerouslySetInnerHTML={{ __html: afterHtml }} />}
+              <AdSlot slot={siteConfig.adsense.slotArticleBottom} label="Advertisement" />
             </div>
 
             {/* FAQ (renders structured data too — see FAQPage JSON-LD above) */}
@@ -271,4 +277,12 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
       <CopyCode copy={t.copyCode} />
     </>
   )
+}
+
+function splitAtParagraphBoundary(html: string): [string, string] {
+  if (!html) return ["", ""]
+  const midpoint = Math.floor(html.length / 2)
+  const boundary = html.lastIndexOf("</p>", midpoint)
+  if (boundary === -1) return [html, ""]
+  return [html.slice(0, boundary + 4), html.slice(boundary + 4)]
 }
