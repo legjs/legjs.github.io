@@ -1,6 +1,7 @@
 {
   "redirects": [
     { "source": "/about", "destination": "/about/", "statusCode": 301 },
+    { "source": "/privacy", "destination": "/privacy/", "statusCode": 301 },
     { "source": "/blog", "destination": "/blog/", "statusCode": 301 },
     { "source": "/blog/:slug", "destination": "/blog/:slug/", "statusCode": 301 },
     { "source": "/blog/tag/:tag", "destination": "/blog/tag/:tag/", "statusCode": 301 },

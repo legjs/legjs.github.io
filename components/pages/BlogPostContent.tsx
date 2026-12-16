@@ -5,11 +5,7 @@ import { renderMarkdown } from "@/lib/markdown"
 import { siteConfig, absUrl } from "@/lib/site"
 import { getDictionary, fmt, formatDate, localizedPath, type Locale } from "@/lib/i18n"
 import { locales, localeNames } from "@/lib/i18n/config"
-import ChargingEurope from "@/components/ChargingEurope"
-import EarthquakePulse from "@/components/EarthquakePulse"
-import HkEvCharging from "@/components/HkEvCharging"
-import ElNinoPulse from "@/components/ElNinoPulse"
-import ElNinoExplainer from "@/components/ElNinoExplainer"
+import InteractiveEmbed from "@/components/pages/InteractiveEmbed"
 import AdSlot from "@/components/AdSlot"
 import TableOfContents from "@/components/TableOfContents"
 import TagList from "@/components/TagList"
@@ -192,19 +188,9 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
               <div dangerouslySetInnerHTML={{ __html: midFirst }} />
               <AdSlot slot={siteConfig.adsense.slotInArticle} layout="fluid" label="In-article advertisement" />
               <div dangerouslySetInnerHTML={{ __html: midSecond }} />
-              {interactiveSlug === "ev-charging-europe" ? (
-                <ChargingEurope basePath={siteConfig.basePath} language={locale} />
+              {interactiveSlug ? (
+                <InteractiveEmbed slug={interactiveSlug} basePath={siteConfig.basePath} locale={locale} />
               ) : null}
-              {interactiveSlug === "europe-earthquakes-ten-years" ? (
-                <EarthquakePulse basePath={siteConfig.basePath} locale={locale} />
-              ) : null}
-              {interactiveSlug === "hk-ev-charging" ? (
-                <HkEvCharging basePath={siteConfig.basePath} locale={locale} />
-              ) : null}
-              {interactiveSlug === "el-nino-history-in-data" ? (
-                <ElNinoPulse basePath={siteConfig.basePath} locale={locale} />
-              ) : null}
-              {interactiveSlug === "el-nino-explained" ? <ElNinoExplainer locale={locale} /> : null}
               {afterHtml && <div dangerouslySetInnerHTML={{ __html: afterHtml }} />}
               <AdSlot slot={siteConfig.adsense.slotArticleBottom} label="Advertisement" />
             </div>

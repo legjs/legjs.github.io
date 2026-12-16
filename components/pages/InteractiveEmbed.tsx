@@ -1,0 +1,33 @@
+"use client"
+
+import dynamic from "next/dynamic"
+import type { Locale } from "@/lib/i18n"
+
+const ChargingEurope = dynamic(() => import("@/components/ChargingEurope"), { ssr: false })
+const EarthquakePulse = dynamic(() => import("@/components/EarthquakePulse"), { ssr: false })
+const HkEvCharging = dynamic(() => import("@/components/HkEvCharging"), { ssr: false })
+const ElNinoPulse = dynamic(() => import("@/components/ElNinoPulse"), { ssr: false })
+const ElNinoExplainer = dynamic(() => import("@/components/ElNinoExplainer"), { ssr: false })
+
+type Props = {
+  slug: NonNullable<import("@/lib/posts").Post["interactive"]>
+  basePath: string
+  locale: Locale
+}
+
+export default function InteractiveEmbed({ slug, basePath, locale }: Props) {
+  switch (slug) {
+    case "ev-charging-europe":
+      return <ChargingEurope basePath={basePath} language={locale} />
+    case "europe-earthquakes-ten-years":
+      return <EarthquakePulse basePath={basePath} locale={locale} />
+    case "hk-ev-charging":
+      return <HkEvCharging basePath={basePath} locale={locale} />
+    case "el-nino-history-in-data":
+      return <ElNinoPulse basePath={basePath} locale={locale} />
+    case "el-nino-explained":
+      return <ElNinoExplainer locale={locale} />
+    default:
+      return null
+  }
+}

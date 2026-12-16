@@ -14,7 +14,7 @@
  *    do not emit `_redirects`: EdgeOne applied those slashless rules to
  *    query-string URLs, turning `/blog/?utm=...` into `/blog/?utm=.../`.
  */
-import { mkdir, copyFile, writeFile, readFile, rm } from "node:fs/promises"
+import { mkdir, copyFile, writeFile, readFile, rm, readdir } from "node:fs/promises"
 import { existsSync, readdirSync } from "node:fs"
 import { fileURLToPath } from "node:url"
 import { join } from "node:path"
@@ -69,6 +69,29 @@ console.log("OG images stabilized under /og/ (+ un-hashed siblings).")
 // not survive in the exported artifact and shadow those rules.
 await rm(join(out, "_redirects"), { force: true })
 console.log("No generated _redirects file; using edgeone.json.")
+
+// ── 2b. Lowercase hrefLang → hreflang ──────────────────────────────────────
+//
+// React 19 emits the camelCase `hrefLang` attribute verbatim, which is not
+// valid HTML — Google reads `hreflang`. Rewrite it in every exported HTML
+// file so alternate-language links are understood by crawlers.
+let hreflangFiles = 0
+async function fixHreflang(dir) {
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const full = join(dir, entry.name)
+    if (entry.isDirectory()) {
+      await fixHreflang(full)
+    } else if (entry.name.endsWith(".html")) {
+      const html = await readFile(full, "utf8")
+      if (html.includes("hrefLang=")) {
+        await writeFile(full, html.replaceAll("hrefLang=", "hreflang="))
+        hreflangFiles += 1
+      }
+    }
+  }
+}
+await fixHreflang(out)
+console.log(`hreflang attribute lowercased in ${hreflangFiles} files.`)
 
 // ── 3. EV report bundle fixes ───────────────────────────────────────────────
 //
