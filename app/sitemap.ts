@@ -63,6 +63,11 @@ function localizedEntries(
       changeFrequency: "yearly",
       priority: meta.priority - 0.3,
     },
+    {
+      url: absUrl(localizedPath(locale, "/privacy/")),
+      changeFrequency: "yearly",
+      priority: meta.priority - 0.4,
+    },
   ]
   const postEntries: MetadataRoute.Sitemap = posts.map((post) => ({
     url: absUrl(localizedPath(locale, `/blog/${post.slug}/`)),
@@ -123,6 +128,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.7,
       alternates: { languages: languageAlternates("/about/") },
+    },
+    {
+      url: absUrl("/privacy/"),
+      changeFrequency: "yearly",
+      priority: 0.6,
+      alternates: { languages: languageAlternates("/privacy/") },
     },
     ...enPosts.map((post) => ({
       url: absUrl(`/blog/${post.slug}/`),

@@ -154,6 +154,11 @@ const en = {
     rights: "© {year} {name}. All rights reserved.",
     builtWith: "Built with Next.js · statically exported · hosted for free",
     socialAria: "Social links",
+    privacy: "Privacy policy",
+  },
+  privacy: {
+    effective: "Effective date",
+    backHome: "← Back to home",
   },
   themeToggle: {
     toLight: "Switch to light mode",

@@ -26,6 +26,14 @@ export default function Footer({
           </p>
           <p className="text-xs text-zinc-500 dark:text-zinc-500">
             {copy?.builtWith ?? "Built with Next.js · statically exported · hosted for free"}
+            {copy?.privacy ? (
+              <>
+                {" · "}
+                <Link href={link("/privacy/")} className="transition hover:text-zinc-800 dark:hover:text-zinc-200">
+                  {copy.privacy}
+                </Link>
+              </>
+            ) : null}
           </p>
         </div>
 

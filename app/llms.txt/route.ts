@@ -26,6 +26,7 @@ export async function GET() {
   lines.push(`- [Blog](${absUrl("/blog/")}): all articles, newest first`)
   lines.push(`- [Projects](${absUrl("/projects/")}): selected work with demos and source code`)
   lines.push(`- [About](${absUrl("/about/")}): who I am, my stack, and how to contact me`)
+  lines.push(`- [Privacy policy](${absUrl("/privacy/")}): what the site collects and how ad/analytics cookies are used`)
   lines.push("")
 
   if (projects.length > 0) {

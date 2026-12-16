@@ -150,6 +150,11 @@ const zhTW = {
     rights: "© {year} {name}. 保留所有權利。",
     builtWith: "以 Next.js 建置 · 純靜態匯出 · 免費託管",
     socialAria: "社群連結",
+    privacy: "隱私權政策",
+  },
+  privacy: {
+    effective: "生效日期",
+    backHome: "← 返回首頁",
   },
   themeToggle: {
     toLight: "切換至淺色模式",

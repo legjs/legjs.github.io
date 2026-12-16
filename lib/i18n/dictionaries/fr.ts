@@ -152,7 +152,12 @@ const dict = {
   "footer": {
     "rights": "© {year} {name}. Tous droits réservés.",
     "builtWith": "Construit avec Next.js · exporté statiquement · hébergé gratuitement",
-    "socialAria": "Liens sociaux"
+    "socialAria": "Liens sociaux",
+    "privacy": "Politique de confidentialité"
+  },
+  "privacy": {
+    "effective": "Date d'entrée en vigueur",
+    "backHome": "← Retour à l'accueil"
   },
   "themeToggle": {
     "toLight": "Passer en mode clair",
