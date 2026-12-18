@@ -1,0 +1,44 @@
+.root {
+  --el-border: #e4e4e7;
+  --el-surface: #ffffff;
+  --el-surface-2: #fafafa;
+  --el-text: #18181b;
+  --el-muted: #71717a;
+  --el-faint: #a1a1aa;
+  --el-red: #b91c1c;
+  --el-blue: #1d4ed8;
+  --el-neutral: #a1a1aa;
+  margin-block: 3rem 4rem;
+  scroll-margin-top: 6rem;
+  color: var(--el-text);
+}
+:global(.dark) .root {
+  --el-border: #27272a;
+  --el-surface: #09090b;
+  --el-surface-2: #111113;
+  --el-text: #e4e4e7;
+  --el-muted: #a1a1aa;
+  --el-faint: #52525b;
+  --el-red: #f87171;
+  --el-blue: #60a5fa;
+  --el-neutral: #52525b;
+}
+.panel { border: 1px solid var(--el-border); border-radius: 0.9rem; background: var(--el-surface); padding: 1.1rem 1.2rem 1rem; margin-bottom: 1rem; }
+.blockTitle { margin: 0.2rem 0 0; font-size: 1rem; font-weight: 650; letter-spacing: -0.01em; }
+.blockSubtitle { margin: 0.3rem 0 0.9rem; font-size: 0.8125rem; line-height: 1.6; color: var(--el-muted); max-width: 44rem; }
+.note { margin: 0.6rem 0 0; font-size: 0.75rem; line-height: 1.6; color: var(--el-faint); max-width: 46rem; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+.side { border: 1px solid var(--el-border); border-radius: 0.7rem; padding: 0.7rem 0.8rem; background: var(--el-surface-2); }
+.sideTitle { margin: 0 0 0.1rem; font-size: 0.8125rem; font-weight: 650; }
+.sideValue { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1.5rem; font-weight: 650; line-height: 1.2; }
+.sideUnit { font-size: 0.75rem; color: var(--el-muted); margin-left: 0.2rem; }
+.sideSub { font-size: 0.6875rem; color: var(--el-muted); }
+.warm { color: var(--el-red); }
+.cold { color: var(--el-blue); }
+.chartWrap { width: 100%; position: relative; }
+.chartWrap svg { display: block; width: 100%; height: auto; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin-top: 0.6rem; font-size: 0.75rem; color: var(--el-muted); }
+.legendItem { display: inline-flex; align-items: center; gap: 0.4rem; }
+.dot { width: 0.6rem; height: 0.6rem; border-radius: 999px; flex: none; }
+.sourceNote { margin-top: 0.9rem; font-size: 0.75rem; line-height: 1.6; color: var(--el-faint); }
+@media (max-width: 640px) { .split { grid-template-columns: 1fr; } }

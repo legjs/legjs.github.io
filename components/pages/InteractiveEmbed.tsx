@@ -9,6 +9,7 @@ const HkEvCharging = dynamic(() => import("@/components/HkEvCharging"), { ssr: f
 const ElNinoPulse = dynamic(() => import("@/components/ElNinoPulse"), { ssr: false })
 const ElNinoExplainer = dynamic(() => import("@/components/ElNinoExplainer"), { ssr: false })
 const ElNino2026Dashboard = dynamic(() => import("@/components/ElNino2026Dashboard"), { ssr: false })
+const ElNino2026Extremes = dynamic(() => import("@/components/ElNino2026Extremes"), { ssr: false })
 
 type Props = {
   slug: NonNullable<import("@/lib/posts").Post["interactive"]>
@@ -30,6 +31,8 @@ export default function InteractiveEmbed({ slug, basePath, locale }: Props) {
       return <ElNinoExplainer locale={locale} />
     case "el-nino-2026-the-strongest-on-record":
       return <ElNino2026Dashboard locale={locale} />
+    case "el-nino-2026-summer-heat-winter-cold-extremes":
+      return <ElNino2026Extremes locale={locale} />
     default:
       return null
   }

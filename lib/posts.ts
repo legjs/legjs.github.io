@@ -61,6 +61,7 @@ export interface Post {
     | "el-nino-history-in-data"
     | "el-nino-explained"
     | "el-nino-2026-the-strongest-on-record"
+    | "el-nino-2026-summer-heat-winter-cold-extremes"
   /** Absolute URL of the canonical home when this post is a mirror (e.g. syndicated). */
   canonical?: string
   readingTime: number
@@ -146,6 +147,7 @@ function parseFile(fileName: string, dir: string, locale: Locale): Post {
       "el-nino-history-in-data",
       "el-nino-explained",
       "el-nino-2026-the-strongest-on-record",
+      "el-nino-2026-summer-heat-winter-cold-extremes",
     ].includes(data.interactive as string)
       ? data.interactive
       : undefined,
