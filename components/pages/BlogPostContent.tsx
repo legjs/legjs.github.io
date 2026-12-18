@@ -39,6 +39,8 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
             ? { id: "explore-el-nino", text: t.post.interactiveElNinoHeading }
             : interactiveSlug === "el-nino-explained"
               ? { id: "explore-el-nino-explainer", text: t.post.interactiveElNinoExplainerHeading }
+            : interactiveSlug === "el-nino-2026-the-strongest-on-record"
+              ? { id: "explore-el-nino-2026", text: t.post.interactiveElNino2026Heading }
             : null
   const headings = [...introHeadings, ...(interactiveHeading ? [{ ...interactiveHeading, depth: 2 as const }] : []), ...afterHeadings]
   const { prev, next } = getAdjacentPosts(slug, locale)

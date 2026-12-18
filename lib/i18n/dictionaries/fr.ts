@@ -52,6 +52,7 @@ const dict = {
     "interactiveHkEvHeading": "La carte des bornes de recharge publiques de Hong Kong",
     "interactiveElNinoHeading": "L'explorateur ENSO",
     "interactiveElNinoExplainerHeading": "Voir El Niño par vous-même",
+    "interactiveElNino2026Heading": "L'événement record, graphique par graphique",
   },
   "explorer": {
     "searchLabel": "Trouvez quelque chose à lire",
@@ -320,6 +321,22 @@ const dict = {
     "scatterYAxis": "Anomalie de température mondiale (°C)",
     "scatterNote": "Lisez la dérive de gauche à droite : des événements de force presque identique tombent aujourd'hui sur une planète 1 °C plus chaude que dans les années 1970. El Niño n'est pas devenu plus fort – c'est le socle sous lui qui s'est élevé.",
     "sourceNote": "Données : indice océanique Niño et indice d'oscillation australe de la NOAA CPC, températures de surface NOAA ERSSTv5, anomalies de température mondiale NASA GISTEMP v4. Toutes les valeurs sont des observations directes ; les notes de traitement sont dans le dépôt.",
+  },
+  "elNino2026": {
+    "recordStrongest": "ONI, SON 2026 — la mesure la plus forte en 77 ans",
+    "recordFastest": "plus raide montée sur 6 mois vers un événement fort",
+    "recordTemp": "anomalie de température mondiale, août 2026 — le mois le plus chaud jamais mesuré à l'époque",
+    "recordTempSub": " août",
+    "trajectoryTitle": "Trois géants, une courbe",
+    "trajectorySubtitle": "L'événement 2026 (rouge) aux côtés des trois El Niños précédents les plus forts, chacun aligné sur son premier mois au-dessus de +0,5 °C (mois 0). Survolez les points rouges pour les valeurs exactes.",
+    "trajectoryAria": "Trajectoires de l'ONI des événements 2026, 2015-16, 1997-98 et 1982-83, alignées par début",
+    "trajectoryMonthLabel": "mois {n}",
+    "trajectoryLatest": "dernier",
+    "trajectoryNote": "La courbe rouge s'arrête en octobre 2026 — dernière observation publiée ; le talon pointillé marque un événement encore en cours. Les événements précédents culminaient en hiver ; 2026 a atteint le territoire record deux mois avant ce calendrier.",
+    "riseTitle": "Les montées les plus raides",
+    "riseSubtitle": "Plus forte hausse de l'ONI sur six mois dans la fenêtre de chaque événement fort. 2026 a grimpé plus d'un demi-degré plus vite que l'ancien record de 1997.",
+    "riseNote": "Une montée rapide signifie que le couplage océan-atmosphère s'est verrouillé inhabituellement tôt — exactement ce que l'événement 2026 a fait entre février et août.",
+    "sourceNote": "Données : indice océanique Niño de la NOAA CPC (jusqu'à SON 2026) et NASA GISTEMP v4 (jusqu'à septembre 2026). L'événement est en cours ; chaque « record » ici l'est pour l'instant, les mois suivants peuvent l'étendre. Récupéré en décembre 2026.",
   },
 } satisfies Dictionary
 

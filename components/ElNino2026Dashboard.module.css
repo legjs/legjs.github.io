@@ -1,0 +1,211 @@
+.root {
+  --el-border: #e4e4e7;
+  --el-surface: #ffffff;
+  --el-surface-2: #fafafa;
+  --el-text: #18181b;
+  --el-muted: #71717a;
+  --el-faint: #a1a1aa;
+  --el-red: #b91c1c;
+  --el-blue: #1d4ed8;
+  --el-neutral: #a1a1aa;
+  margin-block: 3rem 4rem;
+  scroll-margin-top: 6rem;
+  color: var(--el-text);
+}
+
+:global(.dark) .root {
+  --el-border: #27272a;
+  --el-surface: #09090b;
+  --el-surface-2: #111113;
+  --el-text: #e4e4e7;
+  --el-muted: #a1a1aa;
+  --el-faint: #52525b;
+  --el-red: #f87171;
+  --el-blue: #60a5fa;
+  --el-neutral: #52525b;
+}
+
+.panel {
+  border: 1px solid var(--el-border);
+  border-radius: 0.9rem;
+  background: var(--el-surface);
+  padding: 1.1rem 1.2rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.blockTitle {
+  margin: 0.2rem 0 0;
+  font-size: 1rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.blockSubtitle {
+  margin: 0.3rem 0 0.9rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--el-muted);
+  max-width: 42rem;
+}
+
+.chartWrap {
+  position: relative;
+  width: 100%;
+}
+
+.chartWrap svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.note {
+  margin: 0.6rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--el-faint);
+  max-width: 46rem;
+}
+
+.recordGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--el-border);
+  border-radius: 0.9rem;
+  overflow: hidden;
+  background: var(--el-surface-2);
+  margin-bottom: 1rem;
+}
+
+.recordCell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem;
+  border-right: 1px solid var(--el-border);
+}
+
+.recordCell:last-child { border-right: 0; }
+
+.recordValue {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.35rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--el-red);
+}
+
+.recordValueSub {
+  font-size: 0.75rem;
+  color: var(--el-muted);
+  margin-left: 0.2rem;
+}
+
+.recordLabel {
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  color: var(--el-muted);
+}
+
+.tempSpark {
+  margin-top: 0.4rem;
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 2.2rem;
+}
+
+.tempBar {
+  flex: 1;
+  border-radius: 2px 2px 0 0;
+  background: color-mix(in oklch, var(--el-red) 40%, transparent);
+}
+
+.tempBarHot {
+  background: var(--el-red);
+}
+
+.barRow {
+  display: grid;
+  grid-template-columns: 5.2rem minmax(0, 1fr) 3.4rem;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.32rem 0.3rem;
+  font-size: 0.8125rem;
+}
+
+.barRowActive {
+  background: color-mix(in oklch, var(--el-red) 8%, transparent);
+  border-radius: 0.4rem;
+}
+
+.barLabel {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.barTrack {
+  position: relative;
+  height: 0.85rem;
+  border-radius: 0.25rem;
+  background: color-mix(in oklch, var(--el-neutral) 22%, transparent);
+  overflow: hidden;
+}
+
+.barFill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 0.25rem;
+  background: color-mix(in oklch, var(--el-red) 55%, transparent);
+}
+
+.barFillHot {
+  background: var(--el-red);
+}
+
+.barValue {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-top: 0.7rem;
+  font-size: 0.75rem;
+  color: var(--el-muted);
+}
+
+.legendItem { display: inline-flex; align-items: center; gap: 0.4rem; }
+
+.swatch {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 0.15rem;
+  flex: none;
+}
+
+.swatchLine {
+  width: 1.1rem;
+  height: 0;
+  border-top: 2px solid;
+  flex: none;
+}
+
+.sourceNote {
+  margin-top: 0.9rem;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--el-faint);
+}
+
+@media (max-width: 640px) {
+  .recordGrid { grid-template-columns: 1fr; }
+  .recordCell { border-right: 0; border-bottom: 1px solid var(--el-border); }
+  .recordCell:last-child { border-bottom: 0; }
+}
+

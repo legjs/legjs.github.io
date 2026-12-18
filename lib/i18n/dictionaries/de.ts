@@ -52,6 +52,7 @@ const dict = {
     "interactiveHkEvHeading": "Hong Kongs öffentliche Lade-Infrastruktur-Karte",
     "interactiveElNinoHeading": "Der ENSO-Explorer",
     "interactiveElNinoExplainerHeading": "El Niño selbst sehen",
+    "interactiveElNino2026Heading": "Das Rekordereignis, Grafik für Grafik",
   },
   "explorer": {
     "searchLabel": "Finde etwas Lesenswertes",
@@ -320,6 +321,22 @@ const dict = {
     "scatterYAxis": "Globale Temperaturanomalie (°C)",
     "scatterNote": "Lies die Verschiebung von links nach rechts: Ereignisse von nahezu gleicher Stärke treffen heute auf einen Planeten, der 1 °C wärmer ist als in den 1970ern. El Niño ist nicht stärker geworden – das Fundament darunter ist gestiegen.",
     "sourceNote": "Daten: NOAA-CPC-Ozeanischer-Niño-Index und Southern Oscillation Index, NOAA ERSSTv5-Meeresoberflächentemperaturen, NASA GISTEMP v4 globale Temperaturanomalien. Alle Werte sind direkte Beobachtungen; Verarbeitungshinweise liegen im Repository.",
+  },
+  "elNino2026": {
+    "recordStrongest": "ONI, SON 2026 — die stärkste Messung in 77 Jahren",
+    "recordFastest": "steilster 6-Monats-Anstieg eines starken Ereignisses",
+    "recordTemp": "globale Temperaturanomalie, August 2026 — der damals heißeste je gemessene Monat",
+    "recordTempSub": " Aug",
+    "trajectoryTitle": "Drei Giganten, ein Verlaufsdiagramm",
+    "trajectorySubtitle": "Das Ereignis 2026 (rot) neben den drei stärksten El Niños zuvor, jeweils am ersten Monat über +0,5 °C ausgerichtet (Monat 0). Für exakte Werte die roten Punkte berühren.",
+    "trajectoryAria": "ONI-Verläufe der Ereignisse 2026, 2015-16, 1997-98 und 1982-83, nach Beginn ausgerichtet",
+    "trajectoryMonthLabel": "Monat {n}",
+    "trajectoryLatest": "aktuell",
+    "trajectoryNote": "Die rote Kurve endet im Oktober 2026 — der letzten veröffentlichten Beobachtung; der gestrichelte Stummel markiert, dass das Ereignis noch läuft. Frühere Ereignisse gipfelten im Winter; 2026 erreichte den Rekordbereich zwei Monate vor diesem Kalender.",
+    "riseTitle": "Die steilsten Anstiege",
+    "riseSubtitle": "Größter Sechs-Monats-Anstieg des ONI im Zeitfenster jedes starken Ereignisses. 2026 stieg mehr als einen halben Grad schneller als der bisherige Rekord von 1997.",
+    "riseNote": "Ein schneller Anstieg bedeutet, dass die Ozean-Atmosphäre-Kopplung ungewöhnlich früh einrastete — genau dies geschah zwischen Februar und August 2026.",
+    "sourceNote": "Daten: NOAA-CPC-Ozeanischer-Niño-Index (bis SON 2026) und NASA GISTEMP v4 (bis September 2026). Das Ereignis läuft noch; jeder „Rekord“ hier ist ein Rekord bislang, spätere Monate können ihn erweitern. Abgerufen Dezember 2026.",
   },
 } satisfies Dictionary
 

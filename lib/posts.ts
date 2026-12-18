@@ -60,6 +60,7 @@ export interface Post {
     | "hk-ev-charging"
     | "el-nino-history-in-data"
     | "el-nino-explained"
+    | "el-nino-2026-the-strongest-on-record"
   /** Absolute URL of the canonical home when this post is a mirror (e.g. syndicated). */
   canonical?: string
   readingTime: number
@@ -144,6 +145,7 @@ function parseFile(fileName: string, dir: string, locale: Locale): Post {
       "hk-ev-charging",
       "el-nino-history-in-data",
       "el-nino-explained",
+      "el-nino-2026-the-strongest-on-record",
     ].includes(data.interactive as string)
       ? data.interactive
       : undefined,

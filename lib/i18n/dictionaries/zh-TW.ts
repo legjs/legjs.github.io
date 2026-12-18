@@ -57,6 +57,7 @@ const zhTW = {
     interactiveHkEvHeading: "香港公共充電地圖",
     interactiveElNinoHeading: "ENSO 探索器",
     interactiveElNinoExplainerHeading: "親眼看見聖嬰",
+    interactiveElNino2026Heading: "一次看懂紀錄事件",
   },
   explorer: {
     searchLabel: "找點值得讀的東西",
@@ -319,6 +320,22 @@ const zhTW = {
     scatterYAxis: "全球溫度異常（°C）",
     scatterNote: "從左往右看這條漂移：強度幾乎相同的事件，如今落在比 1970 年代暖 1 °C 的地球上。聖嬰沒有變強——是它腳下的基準升高了。",
     sourceNote: "資料來源：NOAA CPC 海洋尼諾指數與南方振盪指數、NOAA ERSSTv5 海溫、NASA GISTEMP v4 全球溫度異常。全部為直接觀測值；處理細節見程式碼庫。",
+  },
+  elNino2026: {
+    recordStrongest: "ONI，2026 年 9–11 月——77 年紀錄中最強讀數",
+    recordFastest: "史上任何強事件中最陡的 6 個月爬升",
+    recordTemp: "全球溫度異常，2026 年 8 月——當時史上最熱月份",
+    recordTempSub: " 8月",
+    trajectoryTitle: "三巨頭，一張軌跡圖",
+    trajectorySubtitle: "2026 年事件（紅色）與此前三次最強聖嬰並排，各自對齊到首次突破 +0.5 °C 的月份（第 0 月）。滑鼠懸停紅點可看確切數值。",
+    trajectoryAria: "2026、2015-16、1997-98 與 1982-83 聖嬰事件的 ONI 軌跡，按起點月份對齊",
+    trajectoryMonthLabel: "第 {n} 月",
+    trajectoryLatest: "最新",
+    trajectoryNote: "紅色曲線止於 2026 年 10 月，因為那是最新發布的觀測；虛線表示事件仍在進行。過去每個強事件都在冬季見頂，而 2026 比這個日曆提前兩個月就進入了紀錄區。",
+    riseTitle: "史上最陡的爬升",
+    riseSubtitle: "各強事件窗口內 ONI 的最大六個月增幅。2026 年事件的爬升比 1997 年保持的舊紀錄還快半度以上。",
+    riseNote: "爬升快意味著海洋—大氣耦合異常早地鎖定——這正是 2026 年事件在 2 月到 8 月之間做的事。",
+    sourceNote: "資料：NOAA CPC 海洋尼諾指數（至 2026 年 9–11 月季）與 NASA GISTEMP v4（至 2026 年 9 月）。事件仍在進行中；此處每個「紀錄」都是至今為止的紀錄，後續月份可能繼續改寫。資料取得於 2026 年 12 月。",
   },
 } satisfies Dictionary
 

@@ -58,6 +58,7 @@ const en = {
     interactiveHkEvHeading: "Hong Kong’s public charging map",
     interactiveElNinoHeading: "The ENSO explorer",
     interactiveElNinoExplainerHeading: "See El Niño for yourself",
+    interactiveElNino2026Heading: "The record event, chart by chart",
   },
   explorer: {
     searchLabel: "Find something worth reading",
@@ -326,6 +327,22 @@ const en = {
     scatterYAxis: "Global temperature anomaly (°C)",
     scatterNote: "Read the drift from left to right: events of nearly identical strength now land on a planet 1 °C hotter than they did in the 1970s. El Niño did not get stronger — the baseline underneath it rose.",
     sourceNote: "Data: NOAA CPC Oceanic Niño Index and Southern Oscillation Index, NOAA ERSSTv5 sea-surface temperatures, NASA GISTEMP v4 global temperature anomalies. All values are direct observations; processing notes are in the repository.",
+  },
+  elNino2026: {
+    recordStrongest: "ONI, SON 2026 — the strongest reading in 77 years of record",
+    recordFastest: "steepest 6-month climb into any strong event on record",
+    recordTemp: "global temperature anomaly, August 2026 — hottest month ever measured at the time",
+    recordTempSub: " Aug",
+    trajectoryTitle: "Three giants, one trajectory chart",
+    trajectorySubtitle: "The 2026 event (red) alongside the three previous strongest El Niños, each aligned at its first month above +0.5 °C (month 0). Hover the red dots for exact values.",
+    trajectoryAria: "Oceanic Niño Index trajectories of the 2026, 2015-16, 1997-98 and 1982-83 El Niño events, aligned by onset month",
+    trajectoryMonthLabel: "mo {n}",
+    trajectoryLatest: "latest",
+    trajectoryNote: "The red curve stops at October 2026 because that is the latest published observation; the dashed stub marks that the event is still running. Every earlier event peaked in winter; 2026 reached record territory two months ahead of that calendar.",
+    riseTitle: "The steepest climbs on record",
+    riseSubtitle: "Largest six-month increase in the ONI within each strong event's window. The 2026 event rose more than half a degree faster than the previous record set in 1997.",
+    riseNote: "A fast rise means the ocean-atmosphere coupling locked in unusually early in the year — which is precisely what the 2026 event did between February and August.",
+    sourceNote: "Data: NOAA CPC Oceanic Niño Index (through SON 2026) and NASA GISTEMP v4 (through September 2026). The event is ongoing; every \"record\" here is a record so far, and later months may extend it. Retrieved December 2026.",
   },
 }
 
