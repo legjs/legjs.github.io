@@ -3,8 +3,13 @@ import { pageMetadata } from "@/lib/site"
 import { fmt, getDictionary, languageAlternates, localizedPath, type Locale } from "@/lib/i18n"
 import { getPostsByTag } from "@/lib/posts"
 
-/** Tag archives with fewer posts than this are thin and should not be indexed. */
-const MIN_TAG_POSTS_FOR_INDEX = 2
+/**
+ * Tag archives are thin by nature: a list of two post titles is not a page
+ * worth ranking. They stay out of the sitemap and are noindexed unless they
+ * hold enough posts to be a genuine topic hub (3+). Google was reporting
+ * "excluded by noindex" for sitemap-listed tag pages, which is a wasted crawl.
+ */
+const MIN_TAG_POSTS_FOR_INDEX = 3
 
 export function isTagIndexable(tag: string, locale: Locale = "en"): boolean {
   return getPostsByTag(tag, locale).length >= MIN_TAG_POSTS_FOR_INDEX
