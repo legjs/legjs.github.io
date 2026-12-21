@@ -15,6 +15,36 @@ export default function robots(): MetadataRoute.Robots {
         // protection rewrite produces crawlable 404 links).
         disallow: ["/lib/", "/cdn-cgi/"],
       },
+      // AI search and answer engines: explicitly allowed. These fetch pages to
+      // ground live answers with citations, which is the traffic this site
+      // wants. Listed by name so a CDN template change cannot silently block
+      // them, and because crawlers pick the most specific matching group.
+      {
+        userAgent: ["OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User"],
+        allow: "/",
+        disallow: ["/lib/", "/cdn-cgi/"],
+      },
+      // Model-training crawlers: not allowed. Training is a one-time copy with
+      // no traffic returned to the site, unlike the answer engines above.
+      {
+        userAgent: [
+          "GPTBot",
+          "ClaudeBot",
+          "Claude-Web",
+          "anthropic-ai",
+          "CCBot",
+          "Google-Extended",
+          "GoogleOther",
+          "Applebot-Extended",
+          "Bytespider",
+          "Amazonbot",
+          "meta-externalagent",
+          "cohere-ai",
+          "Diffbot",
+          "omgili",
+        ],
+        disallow: "/",
+      },
     ],
     sitemap: absUrl("/sitemap.xml"),
     // No `host:` directive: it is a Yandex-only extension that Googlebot
