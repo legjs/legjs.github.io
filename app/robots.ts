@@ -9,11 +9,11 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        // Paths that must never be crawled: /lib/ is a WASM-directory example
-        // mentioned in a tutorial code block (Google extracts it as a URL and
-        // hits a 404); /cdn-cgi/ is Cloudflare's own edge namespace (its email
-        // protection rewrite produces crawlable 404 links).
-        disallow: ["/lib/", "/cdn-cgi/"],
+        // /cdn-cgi/ is Cloudflare's own edge namespace: its email-protection
+        // rewrite produces crawlable 404 links. /lib/ used to be blocked for a
+        // tutorial code sample that no longer exists; /lib/libredwg/ is now a
+        // real redirect page and should be crawlable so it passes link equity.
+        disallow: ["/cdn-cgi/"],
       },
       // AI search and answer engines: explicitly allowed. These fetch pages to
       // ground live answers with citations, which is the traffic this site

@@ -63,12 +63,17 @@ for (const section of ["blog", "projects"]) {
 }
 console.log("OG images stabilized under /og/ (+ un-hashed siblings).")
 
-// ── 2. Redirects ────────────────────────────────────────────────────────────
+// ── 2. Redirect shims ───────────────────────────────────────────────────────
+//
+// Old CDN-config redirects are now real pages (app/(en)/data, /lib/libredwg).
+// GitHub Pages writes them as `<dir>/index.html`, so a slashless URL gets one
+// 301 to the slashed form before the shim forwards on. That extra hop is
+// accepted: a file and a directory cannot share a name on a static host, so
+// the slashless form cannot serve the shim directly.
 
-// Keep redirects in edgeone.json only. A stale copy from an older build must
-// not survive in the exported artifact and shadow those rules.
+// A stale copy from an older build must not survive and shadow the new rules.
 await rm(join(out, "_redirects"), { force: true })
-console.log("No generated _redirects file; using edgeone.json.")
+console.log("Redirect shims emitted as static pages; no _redirects file.")
 
 // ── 2b. Lowercase hrefLang → hreflang ──────────────────────────────────────
 //
