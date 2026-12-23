@@ -59,6 +59,7 @@ const zhTW = {
     interactiveElNinoExplainerHeading: "親眼看見聖嬰",
     interactiveElNino2026Heading: "一次看懂紀錄事件",
     interactiveElNino2026ExtremesHeading: "夏與冬，一站一站看",
+    interactiveElNinoPeakHeading: "同一次事件，三個峰值數字",
   },
   explorer: {
     searchLabel: "找點值得讀的東西",
@@ -363,6 +364,23 @@ const zhTW = {
     legendStation: "其他站點",
     mapNote: "地圖使用簡單的等距圓柱投影，呈現的是觀測站覆蓋範圍，而非網格化場；所以空白代表觀測網的空白，不代表天氣上的空白。",
     sourceNote: "資料：NOAA GHCN-Daily，{stations} 個站、{countries} 個國家，紀錄回溯至 1991 年或更早。2026 年 6–8 月的逐日 TMAX 與 11 月 1 日至 12 月 13 日的逐日 TMIN（取得資料時的最新觀測）。紀錄以各站自身歷史比較；12 月 14–31 日尚未觀測。",
+  },
+  elNinoPeak: {
+    metersTitle: "同一次事件，三個峰值數字",
+    metersSubtitle: "每個機構發布自己的指數。三個數字描述的是同一片海、同一個月，但量測方式不同——所以它們宣告的「峰值」大小也不一樣。",
+    nino34Label: "尼諾 3.4 區月距平",
+    nino34Agency: "中國國家氣候中心 · 2026 年 10 月",
+    nino3Label: "尼諾 3 區（東太平洋）",
+    nino3Agency: "NOAA CPC · 2026 年 11 月",
+    oniLabel: "海洋尼諾指數（三個月平均）",
+    oniAgency: "NOAA CPC · SON 2026",
+    metersNote: "虛線標示 +2.5 °C，是 NOAA 用來界定「歷史級事件」的相對指數門檻。三條長條並非同一刻度：各自按所屬指數的紀錄範圍填滿。它們的共同點是見頂的月份——2026 年 11、12 月。",
+    climbTitle: "從中性到破紀錄，走了九個月",
+    climbSubtitle: "2026 年海洋尼諾指數。5 月突破 +0.5 °C，7 月越過 +2.0 °C，至今仍未轉向下行。",
+    climbAria: "2026 年 1 月至 10 月的海洋尼諾指數逐月值",
+    climbAxis: "ONI（°C）",
+    climbNote: "10 月的 +2.73 °C 是 77 年紀錄中最高。11、12 月的數值尚未發布；所謂「見頂」，描述的是這片海走到哪裡，而不是已經停在哪裡。",
+    sourceNote: "數值來源：NOAA CPC 海洋尼諾指數（oni.ascii.txt）與 2026 年 12 月 10 日 ENSO 診斷討論；中國國家氣候中心 2026 年 12 月 3 日記者會；日本氣象廳 El Niño Outlook（2026 年 12 月 10 日）；澳洲氣象局南半球監測（2026 年 12 月 22 日）。",
   },
 } satisfies Dictionary
 

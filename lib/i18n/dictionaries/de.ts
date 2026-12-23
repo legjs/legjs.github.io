@@ -54,6 +54,7 @@ const dict = {
     "interactiveElNinoExplainerHeading": "El Niño selbst sehen",
     "interactiveElNino2026Heading": "Das Rekordereignis, Grafik für Grafik",
     "interactiveElNino2026ExtremesHeading": "Sommer gegen Winter, Station für Station",
+    "interactiveElNinoPeakHeading": "Ein Ereignis, drei Höchstwerte",
   },
   "explorer": {
     "searchLabel": "Finde etwas Lesenswertes",
@@ -364,6 +365,23 @@ const dict = {
     "legendStation": "Andere Station",
     "mapNote": "Die Karte ist eine einfache Plattkarte; sie zeigt die Stationsabdeckung, kein Rasterfeld — Lücken sind Lücken im Messnetz, nicht im Wetter.",
     "sourceNote": "Daten: NOAA GHCN-Daily, {stations} Stationen in {countries} Ländern mit Reihen bis mindestens 1991. Tages-TMAX Juni–August und TMIN 1. November–13. Dezember 2026 (letzte Beobachtung bei Abruf). Rekorde werden gegen die eigene Stationsreihe geprüft; 14.–31. Dezember ist noch nicht beobachtet.",
+  },
+  "elNinoPeak": {
+    "metersTitle": "Ein Ereignis, drei Höchstwerte",
+    "metersSubtitle": "Jede Agentur veröffentlicht ihren eigenen Index. Alle drei beschreiben denselben Ozean im selben Monat, messen ihn aber unterschiedlich — der verkündete „Höhepunkt“ fällt deshalb unterschiedlich groß aus.",
+    "nino34Label": "Niño 3.4, Monatsanomalie",
+    "nino34Agency": "China NMC · Oktober 2026",
+    "nino3Label": "Niño 3, östlicher Pazifik",
+    "nino3Agency": "NOAA CPC · November 2026",
+    "oniLabel": "Oceanic Niño Index (3-Monats-Mittel)",
+    "oniAgency": "NOAA CPC · SON 2026",
+    "metersNote": "Die gestrichelte Linie markiert +2,5 °C, die Schwelle, ab der NOAA auf dem relativen Index von einem „historischen“ Ereignis spricht. Die Balken haben keine gemeinsame Skala: jeder füllt sich bis zum Rekordbereich seines eigenen Index. Gemeinsam ist ihnen der Monat des Höhepunkts — November und Dezember 2026.",
+    "climbTitle": "Neun Monate von neutral zum Rekord",
+    "climbSubtitle": "Der Oceanic Niño Index im Jahr 2026. Im Mai überschritt er +0,5 °C, im Juli +2,0 °C — und ist bis heute nicht zurückgegangen.",
+    "climbAria": "Monatlicher Oceanic Niño Index von Januar bis Oktober 2026",
+    "climbAxis": "ONI (°C)",
+    "climbNote": "Die +2,73 °C im Oktober sind der höchste Wert der 77-jährigen Reihe. November und Dezember sind noch nicht veröffentlicht; die Höhepunkt-Meldung beschreibt, wohin der Ozean gekommen ist, nicht wo er stehen bleibt.",
+    "sourceNote": "Werte: NOAA CPC Oceanic Niño Index (oni.ascii.txt) und ENSO Diagnostic Discussion vom 10. Dezember 2026; Briefing des China National Climate Centre vom 3. Dezember 2026; El Niño Outlook der Japan Meteorological Agency vom 10. Dezember 2026; Southern Hemisphere Monitoring des Bureau of Meteorology vom 22. Dezember 2026.",
   },
 } satisfies Dictionary
 

@@ -60,6 +60,7 @@ const en = {
     interactiveElNinoExplainerHeading: "See El Niño for yourself",
     interactiveElNino2026Heading: "The record event, chart by chart",
     interactiveElNino2026ExtremesHeading: "Summer vs winter, station by station",
+    interactiveElNinoPeakHeading: "One event, three peak numbers",
   },
   explorer: {
     searchLabel: "Find something worth reading",
@@ -370,6 +371,23 @@ const en = {
     legendStation: "Other station",
     mapNote: "The map is a simple equirectangular projection; it shows station coverage, not a gridded field, so gaps are gaps in the observing network rather than gaps in the weather.",
     sourceNote: "Data: NOAA GHCN-Daily, {stations} stations in {countries} countries with records reaching back to at least 1991. Daily TMAX for June–August and TMIN for November 1–December 13, 2026 (the latest observation at retrieval). Records are compared against each station's own history; December 14–31 is not yet observed.",
+  },
+  elNinoPeak: {
+    metersTitle: "One event, three peak numbers",
+    metersSubtitle: "Each agency publishes its own index. All three describe the same ocean, in the same month, but they measure it differently — so the \"peak\" they announce is a different size.",
+    nino34Label: "Niño 3.4 monthly anomaly",
+    nino34Agency: "China NMC · October 2026",
+    nino3Label: "Niño 3 eastern Pacific",
+    nino3Agency: "NOAA CPC · November 2026",
+    oniLabel: "Oceanic Niño Index (3-month mean)",
+    oniAgency: "NOAA CPC · SON 2026",
+    metersNote: "The dashed line marks +2.5 °C, the threshold NOAA uses for a \"historic\" event on the relative index. The bars are not to the same scale: each fills toward its own index's record range. What they share is the month they peak in — November and December 2026.",
+    climbTitle: "Nine months from neutral to record",
+    climbSubtitle: "The Oceanic Niño Index through 2026. It crossed +0.5 °C in May, passed +2.0 °C in July, and has not yet turned down.",
+    climbAria: "Monthly Oceanic Niño Index from January to October 2026",
+    climbAxis: "ONI (°C)",
+    climbNote: "October's +2.73 °C is the highest in the 77-year record. November and December values are not published yet; the peak announcement describes where the ocean has been, not where it has stopped.",
+    sourceNote: "Values: NOAA CPC Oceanic Niño Index (oni.ascii.txt) and ENSO Diagnostic Discussion, 10 December 2026; China National Climate Centre briefing, 3 December 2026; Japan Meteorological Agency El Niño Outlook, 10 December 2026; Bureau of Meteorology Southern Hemisphere Monitoring, 22 December 2026.",
   },
 }
 

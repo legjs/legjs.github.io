@@ -43,6 +43,8 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
               ? { id: "explore-el-nino-2026", text: t.post.interactiveElNino2026Heading }
             : interactiveSlug === "el-nino-2026-summer-heat-winter-cold-extremes"
               ? { id: "explore-el-nino-2026-extremes", text: t.post.interactiveElNino2026ExtremesHeading }
+            : interactiveSlug === "el-nino-peak-three-numbers"
+              ? { id: "explore-el-nino-peak", text: t.post.interactiveElNinoPeakHeading }
             : null
   const headings = [...introHeadings, ...(interactiveHeading ? [{ ...interactiveHeading, depth: 2 as const }] : []), ...afterHeadings]
   const { prev, next } = getAdjacentPosts(slug, locale)
