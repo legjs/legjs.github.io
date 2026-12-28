@@ -31,7 +31,7 @@ const CONTENT: Record<Locale, Policy> = {
       {
         heading: "Analytics",
         paragraphs: [
-          `This site uses Google Analytics (${"G-Z8XEE5MVPC"}) to understand aggregate visitor behaviour — page views, referrers, countries, and device types. Google Analytics sets cookies and may associate your visit with your Google account if you are signed in to Google services while browsing. You can opt out with Google's official browser add-on: tools.google.com/dlpage/gaoptout.`,
+          `This site uses Google Analytics (${"G-S74G4GSR36"}) to understand aggregate visitor behaviour — page views, referrers, countries, and device types. Google Analytics sets cookies and may associate your visit with your Google account if you are signed in to Google services while browsing. You can opt out with Google's official browser add-on: tools.google.com/dlpage/gaoptout.`,
         ],
       },
       {
@@ -84,7 +84,7 @@ const CONTENT: Record<Locale, Policy> = {
       {
         heading: "流量分析",
         paragraphs: [
-          `本站使用 Google Analytics（${"G-Z8XEE5MVPC"}）了解整體訪客行為——瀏覽量、來源、國家與裝置類型。Google Analytics 會設定 Cookie；如果您瀏覽時登入了 Google 服務，可能會與您的 Google 帳戶關聯。您可使用 Google 官方瀏覽器外掛退出：tools.google.com/dlpage/gaoptout。`,
+          `本站使用 Google Analytics（${"G-S74G4GSR36"}）了解整體訪客行為——瀏覽量、來源、國家與裝置類型。Google Analytics 會設定 Cookie；如果您瀏覽時登入了 Google 服務，可能會與您的 Google 帳戶關聯。您可使用 Google 官方瀏覽器外掛退出：tools.google.com/dlpage/gaoptout。`,
         ],
       },
       {
@@ -137,7 +137,7 @@ const CONTENT: Record<Locale, Policy> = {
       {
         heading: "Analyse",
         paragraphs: [
-          `Diese Website nutzt Google Analytics (${"G-Z8XEE5MVPC"}), um aggregiertes Besucherverhalten zu verstehen – Seitenaufrufe, Referrer, Länder und Gerätetypen. Google Analytics setzt Cookies und kann Ihren Besuch mit Ihrem Google-Konto verknüpfen, wenn Sie bei Google-Diensten angemeldet sind. Opt-out über das offizielle Browser-Add-on: tools.google.com/dlpage/gaoptout.`,
+          `Diese Website nutzt Google Analytics (${"G-S74G4GSR36"}), um aggregiertes Besucherverhalten zu verstehen – Seitenaufrufe, Referrer, Länder und Gerätetypen. Google Analytics setzt Cookies und kann Ihren Besuch mit Ihrem Google-Konto verknüpfen, wenn Sie bei Google-Diensten angemeldet sind. Opt-out über das offizielle Browser-Add-on: tools.google.com/dlpage/gaoptout.`,
         ],
       },
       {
@@ -190,7 +190,7 @@ const CONTENT: Record<Locale, Policy> = {
       {
         heading: "Analyse d'audience",
         paragraphs: [
-          `Ce site utilise Google Analytics (${"G-Z8XEE5MVPC"}) pour comprendre le comportement agrégé des visiteurs — pages vues, provenances, pays et types d'appareils. Google Analytics dépose des cookies et peut associer votre visite à votre compte Google si vous êtes connecté aux services Google. Vous pouvez refuser via l'extension officielle : tools.google.com/dlpage/gaoptout.`,
+          `Ce site utilise Google Analytics (${"G-S74G4GSR36"}) pour comprendre le comportement agrégé des visiteurs — pages vues, provenances, pays et types d'appareils. Google Analytics dépose des cookies et peut associer votre visite à votre compte Google si vous êtes connecté aux services Google. Vous pouvez refuser via l'extension officielle : tools.google.com/dlpage/gaoptout.`,
         ],
       },
       {
