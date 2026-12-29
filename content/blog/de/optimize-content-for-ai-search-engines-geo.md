@@ -44,7 +44,7 @@ Strukturierte Daten helfen der klassischen Suche *und* geben Sprachmodellen verl
 
 Die [llms.txt convention](https://llmstxt.org) ist genau das, wonach sie klingt: eine Markdown-Datei im Wurzelverzeichnis, die LLM-Crawlern sagt, was sich auf der Seite befindet — Abschnitt für Abschnitt, Link für Link. Die Erstellung kostet einen Nachmittag, und so sieht meine konzeptionell aus:
 ```markdown
-# Oliver — Software Engineer & Writer
+# legjs — Software Engineer & Writer
 
 > Projects, engineering notes and web dev guides.
 

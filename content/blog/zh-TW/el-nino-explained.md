@@ -125,7 +125,7 @@ faq:
 
 ## 這些數字從哪裡來
 
-本文的每一個數字都直接來自公開觀測資料集——NOAA 的海洋尼諾指數與南方振盪指數、NOAA 的 ERSSTv5 海溫分析、NASA 的 GISTEMP 全球溫度紀錄。沒有模式模擬、沒有預測推估。處理程式碼開放在[程式碼庫](https://github.com/zulezhe/zulezhe.github.io)。想要這個故事更硬核的資料版——921 個季節的完整史、赤道動畫、滯後分析——請讀[姊妹篇](/zh-TW/blog/el-nino-history-in-data/)。
+本文的每一個數字都直接來自公開觀測資料集——NOAA 的海洋尼諾指數與南方振盪指數、NOAA 的 ERSSTv5 海溫分析、NASA 的 GISTEMP 全球溫度紀錄。沒有模式模擬、沒有預測推估。處理程式碼開放在[程式碼庫](https://github.com/legjs/legjs.github.io)。想要這個故事更硬核的資料版——921 個季節的完整史、赤道動畫、滯後分析——請讀[姊妹篇](/zh-TW/blog/el-nino-history-in-data/)。
 
 ## 資料來源
 

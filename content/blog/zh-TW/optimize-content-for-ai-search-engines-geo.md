@@ -52,7 +52,7 @@ AI 助理用自家爬蟲、自家的 user agent——`GPTBot`、`ClaudeBot`、`P
 [llms.txt 慣例](https://llmstxt.org)聽起來像什麼就是什麼：根目錄的一份 Markdown 檔案，告訴 LLM 爬蟲站上有哪些內容，一個區塊一個區塊、一條連結一條連結。生成它只花一個下午，我的檔案概念上是這樣：
 
 ```markdown
-# Oliver — Software Engineer & Writer
+# legjs — Software Engineer & Writer
 
 > Projects, engineering notes and web dev guides.
 

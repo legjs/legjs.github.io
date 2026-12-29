@@ -124,7 +124,7 @@ That's also why the current event (2026, peak +2.46 °C, the second strongest on
 
 ## Where these numbers come from
 
-Every number in this article comes straight from public observational datasets — NOAA's Oceanic Niño Index and Southern Oscillation Index, NOAA's ERSSTv5 sea-surface temperature analysis, and NASA's GISTEMP global temperature record. No model simulations, no projections. The processing code is open in the [repository](https://github.com/zulezhe/zulezhe.github.io). If you want the full data-nerd version of this story — 921 seasons of history, the equatorial animation, the lag analysis — read [the companion piece](/blog/el-nino-history-in-data/).
+Every number in this article comes straight from public observational datasets — NOAA's Oceanic Niño Index and Southern Oscillation Index, NOAA's ERSSTv5 sea-surface temperature analysis, and NASA's GISTEMP global temperature record. No model simulations, no projections. The processing code is open in the [repository](https://github.com/legjs/legjs.github.io). If you want the full data-nerd version of this story — 921 seasons of history, the equatorial animation, the lag analysis — read [the companion piece](/blog/el-nino-history-in-data/).
 
 ## Sources
 

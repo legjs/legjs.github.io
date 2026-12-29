@@ -44,7 +44,7 @@ Les données structurées aident la recherche classique *et* donnent aux modèle
 
 Le [llms.txt convention](https://llmstxt.org) est exactement ce que son nom suggère : un fichier markdown à la racine de votre site qui indique aux crawlers LLM ce qui s'y trouve, section par section, lien par lien. Sa génération coûte un après-midi, et voici à quoi ressemble le mien conceptuellement :
 ```markdown
-# Oliver — Software Engineer & Writer
+# legjs — Software Engineer & Writer
 
 > Projects, engineering notes and web dev guides.
 

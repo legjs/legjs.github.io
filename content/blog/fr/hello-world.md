@@ -9,7 +9,7 @@ translationOf: "hello-world"
 
 **TL;DR :** je lance un espace pour partager ce que je construis et ce que j'apprends — notes d'ingénierie, guides pratiques et retours honnêtes sur mes projets personnels. Le site lui-même est un build Next.js entièrement statique, coûte 0 $ à héberger et est optimisé à la fois pour Google et pour les moteurs de recherche basés sur l'IA.
 
-Bonjour, je suis Oliver. Voici mon petit coin d'internet.
+Bonjour, je suis legjs. Voici mon petit coin d'internet.
 
 Pendant un temps, mes notes ont vécu éparpillées un peu partout : des brouillons inachevés dans une application, des extraits de code dans une autre, et tout ce qui valait la peine d'être partagé entassé dans 280 caractères. Ce blog est une tentative de corriger cela — écrire les choses correctement, en public, là où elles pourraient réellement être utiles à quelqu'un d'autre.
 
@@ -33,4 +33,4 @@ Si vous êtes curieux de savoir comment tout cela s'articule, j'ai écrit à pro
 
 ## Dites bonjour
 
-La meilleure façon de me contacter est via [GitHub](https://github.com/zulezhe) — ou de simplement me suivre via le [RSS feed](/rss.xml). Dans tous les cas, merci d'avoir lu ce premier article. D'autres arrivent bientôt.
+La meilleure façon de me contacter est via [GitHub](https://github.com/legjs) — ou de simplement me suivre via le [RSS feed](/rss.xml). Dans tous les cas, merci d'avoir lu ce premier article. D'autres arrivent bientôt.

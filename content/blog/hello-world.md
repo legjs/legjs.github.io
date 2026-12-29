@@ -17,7 +17,7 @@ faq:
 
 **TL;DR:** I'm launching a place to share what I build and learn — engineering notes, practical guides, and honest write-ups of side projects. The site itself is a fully static Next.js build, costs $0 to run, and is optimized for both Google and AI search engines.
 
-Hi, I'm Oliver. This is my corner of the internet.
+Hi, I'm legjs. This is my corner of the internet.
 
 For a while my notes lived in scattered places: half-finished drafts in one app, code snippets in another, and anything worth sharing stuffed into 280 characters. This blog is an attempt to fix that — to write things down properly, in public, where they might actually be useful to someone else.
 
@@ -69,4 +69,4 @@ If you are arriving from a search result and only have thirty seconds, the TL;DR
 
 ## Say hi
 
-The best way to reach me is on [GitHub](https://github.com/zulezhe) — or just follow along through the [RSS feed](/rss.xml). Either way, thanks for reading the first post. There's more on the way.
+The best way to reach me is on [GitHub](https://github.com/legjs) — or just follow along through the [RSS feed](/rss.xml). Either way, thanks for reading the first post. There's more on the way.

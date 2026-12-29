@@ -52,7 +52,7 @@ Structured data helps classic search *and* gives language models reliable facts 
 The [llms.txt convention](https://llmstxt.org) is exactly what it sounds like: a markdown file at your root that tells LLM crawlers what's on the site, section by section, link by link. It costs an afternoon to generate and this is what mine looks like conceptually:
 
 ```markdown
-# Oliver — Software Engineer & Writer
+# legjs — Software Engineer & Writer
 
 > Projects, engineering notes and web dev guides.
 

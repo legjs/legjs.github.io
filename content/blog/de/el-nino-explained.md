@@ -125,7 +125,7 @@ Deshalb zählt das laufende Ereignis (2026, Spitze +2,46 °C, das zweitstärkste
 
 ## Woher die Zahlen kommen
 
-Jede Zahl in diesem Artikel stammt direkt aus öffentlichen Beobachtungsdatensätzen – NOAAs Oceanic Niño Index und Southern Oscillation Index, NOAAs ERSSTv5-Analyse der Meeresoberflächentemperatur und NASAs GISTEMP-Temperaturreihe. Keine Modellsimulationen. Der VerarbeitungCode liegt offen im [Repository](https://github.com/zulezhe/zulezhe.github.io). Die Hardcore-Datenversion der Geschichte – 921 Saisons, Äquatorialanimation, Versatzanalyse – finden Sie im [Begleitartikel](/de/blog/el-nino-history-in-data/).
+Jede Zahl in diesem Artikel stammt direkt aus öffentlichen Beobachtungsdatensätzen – NOAAs Oceanic Niño Index und Southern Oscillation Index, NOAAs ERSSTv5-Analyse der Meeresoberflächentemperatur und NASAs GISTEMP-Temperaturreihe. Keine Modellsimulationen. Der VerarbeitungCode liegt offen im [Repository](https://github.com/legjs/legjs.github.io). Die Hardcore-Datenversion der Geschichte – 921 Saisons, Äquatorialanimation, Versatzanalyse – finden Sie im [Begleitartikel](/de/blog/el-nino-history-in-data/).
 
 ## Quellen
 

@@ -9,7 +9,7 @@
 import { ogLocales, type Locale } from "@/lib/i18n/config"
 
 export interface GiscusConfig {
-  /** e.g. "zulezhe/zulezhe.github.io" */
+  /** e.g. "legjs/legjs.github.io" */
   repo: `${string}/${string}`
   repoId: string
   category: string
@@ -18,17 +18,17 @@ export interface GiscusConfig {
 
 export const siteConfig = {
   /** Your name, used for titles, author metadata and JSON-LD. */
-  name: "Oliver",
+  name: "legjs",
 
   /** Used for the home <title> and Open Graph tags. */
-  title: "Oliver — Software Engineer & Writer",
+  title: "legjs — Software Engineer & Writer",
 
   /** One-liner shown under your name on the home page. */
   tagline: "I build products for the web and write about how they work.",
 
   /** Default meta description (home page, RSS, llms.txt, JSON-LD). */
   description:
-    "Personal website of Oliver — a software engineer sharing side projects, engineering notes, and practical guides about web development, SEO, and building for AI search.",
+    "Personal website of legjs — a software engineer sharing side projects, engineering notes, and practical guides about web development, SEO, and building for AI search.",
 
   /**
    * Canonical site URL WITHOUT a trailing slash — the custom domain the
@@ -53,7 +53,7 @@ export const siteConfig = {
     // links plus a crawlable /cdn-cgi/l/email-protection 404 (Cloudflare
     // rewrites mailto: links, and that endpoint 404s on this host). Set these
     // to real values to re-enable the icons; empty string hides the link.
-    github: "https://github.com/zulezhe",
+    github: "https://github.com/legjs",
     twitter: "",
     email: "",
   },

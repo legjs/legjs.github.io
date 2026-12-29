@@ -125,7 +125,7 @@ C'est aussi pourquoi l'événement en cours (2026, pic +2,46 °C, le deuxième p
 
 ## D'où viennent ces chiffres
 
-Chaque nombre de cet article vient directement de jeux de données d'observation publics — l'indice océanique Niño et l'indice d'oscillation australe de la NOAA, l'analyse de température de surface ERSSTv5 de la NOAA, et la série de température mondiale GISTEMP de la NASA. Aucune simulation de modèle. Le code de traitement est ouvert dans le [dépôt](https://github.com/zulezhe/zulezhe.github.io). La version hardcore de cette histoire — 921 saisons, animation équatoriale, analyse des décalages — se trouve dans [l'article compagnon](/fr/blog/el-nino-history-in-data/).
+Chaque nombre de cet article vient directement de jeux de données d'observation publics — l'indice océanique Niño et l'indice d'oscillation australe de la NOAA, l'analyse de température de surface ERSSTv5 de la NOAA, et la série de température mondiale GISTEMP de la NASA. Aucune simulation de modèle. Le code de traitement est ouvert dans le [dépôt](https://github.com/legjs/legjs.github.io). La version hardcore de cette histoire — 921 saisons, animation équatoriale, analyse des décalages — se trouve dans [l'article compagnon](/fr/blog/el-nino-history-in-data/).
 
 ## Sources
 

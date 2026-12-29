@@ -9,7 +9,7 @@ translationOf: "hello-world"
 
 **TL;DR:** Ich starte einen Ort, um das zu teilen, was ich baue und lerne — Engineering-Notizen, praxisnahe Anleitungen und ehrliche Berichte über Nebenprojekte. Die Website selbst ist ein vollständig statisches Next.js-Build, kostet 0 $ im Betrieb und ist sowohl für Google als auch für KI-Suchmaschinen optimiert.
 
-Hi, ich bin Oliver. Dies ist meine Ecke des Internets.
+Hi, ich bin legjs. Dies ist meine Ecke des Internets.
 
 Eine Zeit lang lagen meine Notizen verstreut herum: halbfertige Entwürfe in der einen App, Code-Snippets in der anderen, und alles, was es wert war, geteilt zu werden, musste in 280 Zeichen passen. Dieser Blog ist ein Versuch, das zu ändern — Dinge richtig aufzuschreiben, öffentlich, an einem Ort, wo sie vielleicht tatsächlich für jemand anderen nützlich sein könnten.
 
@@ -33,4 +33,4 @@ Wenn du wissen möchtest, wie die einzelnen Teile zusammenpassen, habe ich darü
 
 ## Sag Hallo
 
-Am besten erreichst du mich über [GitHub](https://github.com/zulezhe) — oder folge mir einfach über den [RSS feed](/rss.xml). So oder so: Danke, dass du den ersten Beitrag gelesen hast. Es kommt noch mehr.
+Am besten erreichst du mich über [GitHub](https://github.com/legjs) — oder folge mir einfach über den [RSS feed](/rss.xml). So oder so: Danke, dass du den ersten Beitrag gelesen hast. Es kommt noch mehr.
