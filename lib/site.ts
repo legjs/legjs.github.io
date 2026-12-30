@@ -48,7 +48,7 @@ export const siteConfig = {
 
   /** Social / contact links. Empty strings hide the icon in the footer. */
   links: {
-    // Real profiles only — placeholder links (github.com/oliver, x.com/oliver,
+    // Real profiles only — placeholder links (github.com/legjs, x.com/legjs,
     // hello@example.com) shipped to production and produced broken outbound
     // links plus a crawlable /cdn-cgi/l/email-protection 404 (Cloudflare
     // rewrites mailto: links, and that endpoint 404s on this host). Set these

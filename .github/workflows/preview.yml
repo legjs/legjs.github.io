@@ -1,6 +1,6 @@
 name: Preview (i18n branch → GitHub Pages)
 
-# Safe preview: every multi-language experiment lands on zulezhe.github.io
+# Safe preview: every multi-language experiment lands on legjs.github.io
 # (the GitHub Pages native domain) BEFORE touching master. The production
 # chain (EdgeOne Pages → dyzyzj.top) only reacts to master merges, so this
 # workflow can never affect the live site.
@@ -45,9 +45,9 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          NEXT_PUBLIC_SITE_URL: https://zulezhe.github.io
+          NEXT_PUBLIC_SITE_URL: https://legjs.github.io
 
-      # The custom-domain CNAME would redirect zulezhe.github.io →
+      # The custom-domain CNAME would redirect legjs.github.io →
       # dyzyzj.top, which defeats the whole point of a preview URL. Remove
       # it so this deployment answers on the native GitHub Pages domain.
       - name: Strip custom-domain CNAME for preview
