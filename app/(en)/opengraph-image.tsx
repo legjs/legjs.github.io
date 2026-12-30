@@ -33,7 +33,7 @@ export default function OpengraphImage() {
             }}
           />
           <div style={{ fontSize: 30, color: "#a1a1aa", display: "flex" }}>
-            {siteConfig.name.toLowerCase()}.com
+            {new URL(siteConfig.url).hostname}
           </div>
         </div>
 
