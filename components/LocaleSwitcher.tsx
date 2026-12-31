@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation"
 import { localeNames, localePrefixes, locales, defaultLocale, type Locale } from "@/lib/i18n/config"
+import { track } from "@/lib/a7s"
 
 /**
  * Language switcher as a <select>. Derives the counterpart URL from the
@@ -55,7 +56,10 @@ export default function LocaleSwitcher({
       value={locale}
       onChange={(e) => {
         const target = locales.find((l) => l === e.target.value)
-        if (target) window.location.assign(urlFor(target))
+        if (target) {
+          track("lang_switched", { from: locale, to: target })
+          window.location.assign(urlFor(target))
+        }
       }}
       className="rounded-full border border-zinc-300 bg-transparent px-2.5 py-1 text-xs font-medium text-zinc-700 outline-none transition hover:border-zinc-400 focus:border-accent dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-500 dark:focus:border-accent"
     >

@@ -10,6 +10,7 @@ const postLocales = getPostLocaleAvailability()
 import Footer from "@/components/Footer"
 import JsonLd from "@/components/JsonLd"
 import AdSenseScript from "@/components/AdSenseScript"
+import A7sScript from "@/components/A7sScript"
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" })
 const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains", display: "swap" })
@@ -132,6 +133,7 @@ export default function RootLayout({
           </>
         ) : null}
         <AdSenseScript />
+        <A7sScript />
       </head>
       <body className="flex min-h-screen flex-col bg-white font-sans text-zinc-800 antialiased dark:bg-zinc-950 dark:text-zinc-200">
         <JsonLd data={websiteJsonLd} />

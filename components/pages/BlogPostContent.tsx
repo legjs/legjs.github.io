@@ -6,6 +6,7 @@ import { siteConfig, absUrl } from "@/lib/site"
 import { getDictionary, fmt, formatDate, localizedPath, type Locale } from "@/lib/i18n"
 import { locales, localeNames } from "@/lib/i18n/config"
 import InteractiveEmbed from "@/components/pages/InteractiveEmbed"
+import PostViewedTracker from "@/components/PostViewedTracker"
 import AdSlot from "@/components/AdSlot"
 import TableOfContents from "@/components/TableOfContents"
 import TagList from "@/components/TagList"
@@ -108,6 +109,7 @@ export default async function BlogPostContent({ locale, slug }: { locale: Locale
       <JsonLd data={articleJsonLd} />
       <JsonLd data={breadcrumbJsonLd} />
       {faqJsonLd ? <JsonLd data={faqJsonLd} /> : null}
+      <PostViewedTracker slug={post.slug} locale={locale} interactive={interactive} />
 
       <div className="mx-auto max-w-6xl px-6 py-14 sm:py-20">
         <div className={`grid grid-cols-1 gap-12 ${interactive ? "" : "lg:grid-cols-[minmax(0,1fr)_220px]"}`}>

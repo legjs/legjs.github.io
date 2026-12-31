@@ -73,6 +73,7 @@ export const siteConfig = {
   analytics: {
     cloudflareBeacon: "",
     googleAnalyticsId: process.env.NEXT_PUBLIC_GA_ID ?? "G-S74G4GSR36",
+    a7sSite: "s_9h5f2klj",
   },
 
   /**

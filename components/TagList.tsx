@@ -19,6 +19,8 @@ export default function TagList({
         <li key={tag}>
           <Link
             href={href(tag)}
+            data-a7s-event="tag_clicked"
+            data-a7s-prop-tag={tag}
             className="rounded-full bg-zinc-100 px-2.5 py-0.5 text-xs font-medium text-zinc-600 transition hover:bg-accent/10 hover:text-accent dark:bg-zinc-800/80 dark:text-zinc-400 dark:hover:bg-accent/15 dark:hover:text-accent"
           >
             #{tag}
