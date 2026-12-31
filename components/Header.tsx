@@ -42,19 +42,19 @@ export default function Header({
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
         <Link
           href={link("/")}
-          className="text-[15px] font-semibold tracking-tight text-zinc-900 transition hover:text-accent dark:text-zinc-100"
+          className="shrink-0 whitespace-nowrap text-[15px] font-semibold tracking-tight text-zinc-900 transition hover:text-accent dark:text-zinc-100"
         >
           {siteConfig.name}
           <span className="text-accent">.</span>
         </Link>
 
-        <nav className="flex items-center gap-1 sm:gap-2" aria-label={copy.ariaLabel}>
+        <nav className="flex min-w-0 items-center gap-0.5 sm:gap-2" aria-label={copy.ariaLabel}>
           {NAV.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               aria-current={isActive(item.href) ? "page" : undefined}
-              className={`rounded-full px-3 py-1.5 text-sm font-medium transition ${
+              className={`rounded-full px-2 py-1.5 text-sm font-medium transition sm:px-3 ${
                 isActive(item.href)
                   ? "bg-zinc-100 text-zinc-900 dark:bg-zinc-800 dark:text-zinc-100"
                   : "text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100"
@@ -63,10 +63,10 @@ export default function Header({
               {item.label}
             </Link>
           ))}
-          <div className="ml-1 sm:ml-2">
+          <div className="ml-0.5 shrink-0 sm:ml-2">
             <ThemeToggle copy={themeCopy} />
           </div>
-          <div className="ml-0.5">
+          <div className="ml-0.5 shrink-0">
             <LocaleSwitcher locale={locale} copy={localeSwitcherCopy} postLocales={postLocales} />
           </div>
         </nav>

@@ -1,0 +1,210 @@
+{
+ "format": "taste-look/1",
+ "kind": "site",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 850,
+   "firstBytes": 1341463,
+   "samples": 1,
+   "shape": {
+    "type": [
+     60,
+     700,
+     100,
+     -25
+    ],
+    "menu": [
+     [
+      16,
+      2,
+      3,
+      3
+     ],
+     [
+      58,
+      2,
+      4,
+      4
+     ],
+     [
+      63,
+      2,
+      5,
+      4
+     ],
+     [
+      69,
+      2,
+      4,
+      4
+     ],
+     [
+      74,
+      2,
+      3,
+      4
+     ],
+     [
+      78,
+      2,
+      6,
+      3
+     ]
+    ],
+    "heading": [
+     16,
+     20,
+     53,
+     7
+    ],
+    "media": null,
+    "action": [
+     16,
+     65,
+     29,
+     10
+    ],
+    "rhythm": [],
+    "tones": [
+     32,
+     31,
+     32,
+     32,
+     32,
+     32,
+     32,
+     28,
+     31,
+     32,
+     32,
+     32,
+     32,
+     30,
+     31,
+     31,
+     31,
+     32,
+     32,
+     30,
+     31,
+     30,
+     30,
+     32
+    ],
+    "accent": null
+   },
+   "controls": 30,
+   "findings": [
+    {
+     "level": "review",
+     "code": "resource",
+     "where": "browser",
+     "what": "Fetch returned HTTP 404. Check the network panel."
+    }
+   ],
+   "counts": {},
+   "inspectMs": 2136,
+   "image": "desktop.jpg",
+   "frames": [
+    0,
+    425,
+    850
+   ],
+   "elapsedMs": 2280
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 1799,
+   "firstBytes": 1213038,
+   "samples": 1,
+   "shape": {
+    "type": [
+     36,
+     700,
+     111,
+     -25
+    ],
+    "menu": [
+     [
+      6,
+      2,
+      9,
+      3
+     ],
+     [
+      16,
+      2,
+      12,
+      4
+     ],
+     [
+      28,
+      2,
+      18,
+      4
+     ],
+     [
+      47,
+      2,
+      14,
+      4
+     ],
+     [
+      62,
+      2,
+      9,
+      4
+     ],
+     [
+      72,
+      2,
+      23,
+      3
+     ]
+    ],
+    "heading": [
+     6,
+     17,
+     88,
+     5
+    ],
+    "media": null,
+    "action": [
+     6,
+     72,
+     70,
+     9
+    ],
+    "rhythm": []
+   },
+   "controls": 29,
+   "findings": [
+    {
+     "level": "review",
+     "code": "resource",
+     "where": "browser",
+     "what": "Fetch returned HTTP 404. Check the network panel."
+    }
+   ],
+   "counts": {},
+   "inspectMs": 428,
+   "image": "phone.jpg",
+   "frames": [
+    0,
+    600,
+    1199,
+    1799
+   ],
+   "elapsedMs": 619
+  }
+ ],
+ "readyMs": 715,
+ "sampledMs": 3615,
+ "elapsedMs": 8752,
+ "overview": "overview.jpg"
+}
